@@ -5,6 +5,9 @@
   --accent: #2446e8;
   --rule: #cbc8bf;
   --card: #fbfaf7;
+  --deep-blue: #101f49;
+  --portrait-blue: #192e63;
+  --companion: #edf0f8;
   --header-offset: 12rem;
   font-family: system-ui, sans-serif;
   color: var(--ink);
@@ -140,14 +143,51 @@ h3 {
 
 .intro {
   display: grid;
-  justify-items: start;
-  gap: .5rem;
-  padding-block: clamp(2rem, 5.5vw, 4.6rem) clamp(1.9rem, 4vw, 3.4rem);
+  gap: clamp(.75rem, 2vw, 1.3rem);
+  margin-block: clamp(1rem, 2.7vw, 2rem) clamp(2.25rem, 5vw, 4.25rem);
+  padding: clamp(.75rem, 2vw, 1.3rem);
+  border-radius: clamp(1.15rem, 2.4vw, 1.75rem);
+  background: var(--deep-blue);
 }
 
-.intro h1 { margin-block-end: .25rem; }
+.intro-copy {
+  display: grid;
+  align-content: center;
+  justify-items: start;
+  gap: .7rem;
+  min-inline-size: 0;
+  padding: clamp(1rem, 3.75vw, 3.45rem);
+  border-radius: clamp(.8rem, 1.65vw, 1.2rem);
+  background: var(--paper);
+}
 
-.intro p { max-inline-size: 63ch; }
+.intro h1 {
+  max-inline-size: 12ch;
+  margin-block-end: .35rem;
+  font-size: clamp(2.125rem, 4.8vw, 4.15rem);
+  line-height: 1.02;
+  letter-spacing: -.06em;
+}
+
+.intro p { max-inline-size: 44ch; }
+
+.intro-art {
+  position: relative;
+  min-inline-size: 0;
+  overflow: hidden;
+  aspect-ratio: 1.04;
+  border-radius: clamp(.8rem, 1.65vw, 1.2rem);
+  background: var(--portrait-blue);
+}
+
+.intro-art img {
+  position: absolute;
+  inset: 0;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: 50% 53%;
+}
 
 .intro-program {
   font-size: clamp(1rem, 2vw, 1.25rem);
@@ -156,7 +196,8 @@ h3 {
 
 .project-link {
   margin-block-start: .7rem;
-  padding: .65rem .95rem;
+  padding: .72rem 1rem;
+  border-radius: .55rem;
   color: #fff;
   background: var(--accent);
   font-weight: 650;
@@ -171,17 +212,32 @@ h3 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 2.3fr) minmax(0, 1fr);
   align-items: start;
-  gap: 1rem;
+  gap: clamp(.85rem, 2.6vw, 1.65rem);
   margin-block-start: 1.15rem;
 }
 
 .project-card {
+  min-inline-size: 0;
   padding: clamp(1rem, 2.5vw, 1.7rem);
   border: 1px solid var(--rule);
+  border-radius: 1.2rem;
   background: var(--card);
 }
+
+.project-featured h3 {
+  font-size: clamp(1.75rem, 3.6vw, 2.75rem);
+}
+
+.project-featured > p:not(.project-status) { max-inline-size: 58ch; }
+
+.project-companion {
+  border-color: #d8dce8;
+  background: var(--companion);
+}
+
+.project-companion h3 { font-size: clamp(1.25rem, 2vw, 1.6rem); }
 
 .project-status {
   margin-block: .45rem .75rem;
@@ -192,11 +248,12 @@ h3 {
 
 .project-status.is-active { color: var(--accent); }
 
-.project-figure { margin-block-start: 1rem; }
+.project-figure { margin-block-start: clamp(1rem, 2.5vw, 1.5rem); }
 
 .image-window {
   overflow: hidden;
   border: 1px solid #a8acc6;
+  border-radius: .75rem;
   background: #fff;
 }
 
@@ -239,6 +296,25 @@ figcaption, .privacy {
   overflow-wrap: anywhere;
 }
 
+.about-copy {
+  display: grid;
+  grid-template-columns: clamp(5rem, 17vw, 10rem) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(.85rem, 3vw, 1.7rem);
+}
+
+.about-portrait {
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 1rem;
+  background: var(--card);
+}
+
+.about-portrait img {
+  inline-size: 100%;
+  block-size: auto;
+}
+
 .detail-copy p + p { margin-block-start: .55rem; }
 
 .course-list {
@@ -257,6 +333,14 @@ figcaption, .privacy {
 @media (min-width: 48rem) {
   :root { --header-offset: 6.5rem; }
   .shell { inline-size: min(100% - 4rem, 70rem); }
+
+  .intro {
+    grid-template-columns: minmax(0, .94fr) minmax(0, 1.16fr);
+    align-items: center;
+  }
+
+  .intro-art { aspect-ratio: 1.13; }
+
 }
 
 @media (max-width: 47.99rem) {
@@ -265,4 +349,3 @@ figcaption, .privacy {
   .project-grid, .detail-row { grid-template-columns: 1fr; }
   .detail-row { gap: .65rem; }
 }
-

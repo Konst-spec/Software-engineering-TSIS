@@ -38,19 +38,24 @@
 
   <main class="shell">
     <section class="intro" id="intro" aria-labelledby="intro-title" tabindex="-1">
-      <h1 id="intro-title">Константин Болотнов</h1>
-      <p class="intro-program">Я учусь в КБТУ на программе «Информационные системы».</p>
-      <p>Я разрабатываю сайт онлайн-тестирования Basis и интересуюсь машинным обучением.</p>
-      <a class="project-link" href="#projects">Посмотреть проекты</a>
+      <div class="intro-copy">
+        <h1 id="intro-title">Константин Болотнов</h1>
+        <p class="intro-program">Я учусь в КБТУ на программе «Информационные системы».</p>
+        <p>Я разрабатываю сайт онлайн-тестирования Basis и интересуюсь машинным обучением.</p>
+        <a class="project-link" href="#projects">Посмотреть проекты</a>
+      </div>
+      <figure class="intro-art">
+        <img src="/assets/hero-portrait.jpg" width="896" height="1200" alt="Синий пиксельный портрет Константина Болотнова, который поправляет очки." fetchpriority="high">
+      </figure>
     </section>
 
     <section class="projects" id="projects" aria-labelledby="projects-title" tabindex="-1">
       <h2 id="projects-title">Проекты</h2>
       <div class="project-grid">
-        <article class="project-card">
+        <article class="project-card project-featured">
           <h3>Basis</h3>
           <p class="project-status is-active">В разработке</p>
-          <p>Я разрабатываю сайт онлайн-тестирования Basis для курса «Основы информационных систем». Я создал основные страницы и реализовал регистрацию, вход, поиск и фильтрацию.</p>
+          <p>Проект по курсу «Основы информационных систем». Я создал основные страницы и реализовал регистрацию, вход, поиск и фильтрацию.</p>
           <figure class="project-figure">
             <div class="image-window">
               <div class="window-bar" aria-hidden="true"><span>Basis</span><span class="window-decoration"></span></div>
@@ -59,7 +64,7 @@
             <figcaption>Поиск и фильтры на сайте Basis и один найденный тест.</figcaption>
           </figure>
         </article>
-        <article class="project-card">
+        <article class="project-card project-companion">
           <h3>Университетская система</h3>
           <p class="project-status">Индивидуальный учебный проект</p>
           <p>Я самостоятельно разработал эту университетскую систему на Java для курса «Объектно-ориентированное программирование». Я реализовал логику входа в систему.</p>
@@ -69,7 +74,10 @@
 
     <section class="detail-row" id="about" aria-labelledby="about-title" tabindex="-1">
       <h2 id="about-title">Обо мне</h2>
-      <div class="detail-copy">
+      <div class="detail-copy about-copy">
+        <figure class="about-portrait">
+          <img src="/assets/about-portrait.jpg" width="360" height="480" alt="Портрет Константина Болотнова." loading="lazy" decoding="async">
+        </figure>
         <p>Я заинтересовался программированием после того, как прошёл вводный курс по Java в школе.</p>
       </div>
     </section>

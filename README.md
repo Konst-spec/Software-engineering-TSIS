@@ -22,7 +22,8 @@ Open [the Russian-default entry page](http://127.0.0.1:8000/) or go directly to 
 | `kk/index.html`, `ru/index.html`, `en/index.html` | Localized HTML, metadata, headings, project copy, and privacy statement. |
 | `assets/styles.css` | Shared typography, grid, responsive layout, and focus styles. |
 | `assets/navigation.js` | Shared section tracking and language-link updates. |
-| `assets/basis-search.jpg`, `docs/assets.md` | Cropped Basis screenshot and its source and permission record. |
+| `assets/basis-search.jpg`, `assets/hero-portrait.jpg`, `assets/about-portrait.jpg` | Optimized screenshot and portraits. |
+| `docs/assets.md`, `docs/design-notes.md` | Asset provenance, the portrait-led design, and the pre-T6 browser checks. |
 | `docs/language-switch.puml`, `docs/portfolio-components.puml` | Editable PlantUML diagrams. |
 | `AGENTS.md` | Editing and verification conventions. |
 
