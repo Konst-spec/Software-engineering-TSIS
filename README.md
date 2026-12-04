@@ -1,0 +1,63 @@
+# TSIS #01 — Personal portfolio
+
+Checkpoint 3 local prototype for Константин Болотнов, a KBTU Information Systems student. The assignment deadline is **6 December 2026 at 23:59:59**.
+
+The portfolio presents the same six sections in Kazakh, Russian, and English. It describes Basis and an independently built Java university system and links to the supplied public GitHub profile. The portfolio consists of static pages and uses GitHub for contact. The course project descriptions may mention registration and sign-in as project contributions.
+
+## Local preview
+
+From the repository root, run the following with Python 3 installed.
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open [the Russian-default entry page](http://127.0.0.1:8000/) or go directly to [Kazakh](http://127.0.0.1:8000/kk/), [Russian](http://127.0.0.1:8000/ru/), or [English](http://127.0.0.1:8000/en/). Press `Ctrl+C` to stop the server. The site uses system fonts and requires no package installation or build step.
+
+## File structure
+
+| Path | Purpose |
+|---|---|
+| `index.html` | Provisional Russian entry route with a direct language link. |
+| `kk/index.html`, `ru/index.html`, `en/index.html` | Localized HTML, metadata, headings, project copy, and privacy statement. |
+| `assets/styles.css` | Shared typography, grid, responsive layout, and focus styles. |
+| `assets/navigation.js` | Shared section tracking and language-link updates. |
+| `assets/basis-search.jpg`, `docs/assets.md` | Cropped Basis screenshot and its source and permission record. |
+| `docs/language-switch.puml`, `docs/portfolio-components.puml` | Editable PlantUML diagrams. |
+| `AGENTS.md` | Editing and verification conventions. |
+
+The six section IDs are `intro`, `projects`, `about`, `education`, `interests`, and `contact`. Keep them consistent across the three HTML files. Use the same section order and shared stylesheet throughout. The language links have direct destinations in HTML. With JavaScript enabled, the destinations include the current section, whether the visitor got there by selecting a section link or scrolling. The Projects call to action is an in-page link in each language.
+
+## Acceptance checks
+
+These are expected outcomes. Record actual results separately for the build and browser used.
+
+| Requirements and criteria | Expected outcome |
+|---|---|
+| FR-01, FR-03, FR-05, FR-07, FR-08 · AC-01, AC-02, AC-15 | Each direct URL displays six sections, translated interface labels and metadata, the correct UTF-8 and page language, the exact display name, and the approved biography, coursework, activities, and goals. |
+| FR-02, FR-04 · AC-05, AC-06 | Section links and the local Projects action reach the correct heading. Each language switch reaches the matching section after both a section-link visit and manual scrolling. A direct language link still opens its page with JavaScript disabled. |
+| FR-06 · AC-03 · TC-03 · CI-26 | In all three languages, Basis is in development and credits the student for the main pages, registration, sign-in, search, and filtering. The university system is identified as independently built in Java for OOP, with verified sign-in logic. Keep serialization pending source verification. |
+| FR-10, NFR-03 · AC-04, AC-16 | Basis shows only a reviewed image when one is available, with a localized caption and meaningful alt text. A card without an approved image is complete as text. The university system card is text-only. |
+| FR-09, NFR-02 · AC-07, AC-09 | Each Contact link opens `https://github.com/Konst-spec`. For the independent usability check, record whether another person using a language they understand can find Projects and open GitHub without help. |
+| NFR-01, NFR-03 · AC-06, AC-08, AC-17 | Check 320, 390, 768, and 1366 CSS px for overflow and clipped content. In desktop and mobile layouts, check keyboard access, visible focus, headings clear of the header, and the agreed contrast thresholds. |
+| FR-12, NFR-04 · AC-12, AC-14 | Contact includes the localized T2 privacy statement. Review source, metadata, and assets for excluded information and verify the site’s lack of portfolio accounts, contact forms, and analytics. |
+| NFR-07 · AC-13 | A shared spacing change applies to all three pages. The documented preview steps work from the repository root. |
+| FR-11, NFR-05, NFR-06 · AC-10, AC-11 | At launch, verify the selected InfinityFree HTTPS address, HTTP redirects, certificate and mixed content, and measure the agreed transfer size and mobile LCP on each language URL. |
+
+For the later formal test stage, run each language separately, record at least 12 distinct executed tests, and include browser compatibility and error handling. Form testing is not applicable because Contact uses a GitHub link. Retain deployment evidence separately from screenshots shown in the project cards.
+
+## Checkpoint 3 verification · 5 December 2026
+
+- A local loopback smoke test served `/`, `/kk/`, `/ru/`, `/en/`, the stylesheet, the script, and the Basis JPEG. Each returned HTTP 200 and matched the corresponding workspace file byte for byte.
+- Static checks verified the Russian-default entry, six aligned section IDs, UTF-8 and localized metadata, direct language links, the Projects links, the exact GitHub target, localized privacy copy, and the Basis image references. The release source contains no contact forms, analytics, or credentials found by the source scan.
+- JavaScript syntax passed. Simulated browser events exercised all six anchors and scroll positions, invalid fragments, repeated links, and a header resize. These results cover the navigation logic in isolation.
+- The Basis JPEG was visually checked for the intended search, filters, and result and checked for private header details and image metadata. See [AS-01](docs/assets.md).
+- Live browser layout, keyboard focus, browser-based switching and image rendering, and live GitHub reachability remain unverified. The browser preview could not connect, and the browser-control session ended when the Windows browser could not enforce its URL policy. Independent usability and formal release testing remain pending.
+
+## Pending inputs and review
+
+- Actual teacher feedback and approval.
+- Confirmation of the provisional Russian default and review of the localized wording.
+- Source evidence for serialization before adding that contribution to the public copy or marking it verified under the existing IDs.
+- Any further project screenshots and their publication permissions. See the asset register for the Basis image review.
+- The free InfinityFree address, public deployment checks, and screenshots of the launched portfolio.

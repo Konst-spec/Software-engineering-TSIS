@@ -1,0 +1,24 @@
+@startuml
+title Switch languages and preserve the current section
+
+actor Visitor
+participant "Browser and current page" as Page
+participant "Shared section tracker" as Tracker
+participant "Target language page" as Target
+
+alt Visitor uses a section link or View projects
+    Visitor -> Page : Activate an in-page link
+    Page -> Page : Navigate to the shared fragment
+    Page -> Tracker : Record the selected section
+else Visitor scrolls to another section
+    Visitor -> Page : Scroll through the page
+    Page -> Tracker : Resolve the section from the viewport
+end
+
+Tracker -> Page : Update the language link destinations
+Visitor -> Page : Activate another language
+Page -> Target : Follow the direct localized URL and fragment
+Target -> Target : Align the heading below the header
+Target --> Visitor : Display the corresponding section
+
+@enduml

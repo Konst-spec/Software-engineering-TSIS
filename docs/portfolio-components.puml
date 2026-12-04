@@ -1,0 +1,39 @@
+@startuml
+title TSIS #01 local portfolio components
+
+package "Static portfolio" {
+    component "Entry page /" as Entry
+    component "Kazakh page /kk/" as KK
+    component "Russian page /ru/" as RU
+    component "English page /en/" as EN
+    component "Shared stylesheet and system fonts" as Styles
+    component "Section navigation and language switch" as Nav
+    component "Reviewed Basis image" as Basis
+}
+
+artifact "T2 localized content and metadata" as Copy
+component "External GitHub profile" as GitHub
+
+Entry --> RU : provisional default
+
+Copy ..> KK : Kazakh copy and metadata
+Copy ..> RU : Russian copy and metadata
+Copy ..> EN : English copy and metadata
+
+KK ..> Styles
+RU ..> Styles
+EN ..> Styles
+
+KK ..> Nav
+RU ..> Nav
+EN ..> Nav
+
+KK ..> Basis : when available and approved
+RU ..> Basis : when available and approved
+EN ..> Basis : when available and approved
+
+KK --> GitHub : Contact link
+RU --> GitHub : Contact link
+EN --> GitHub : Contact link
+
+@enduml
