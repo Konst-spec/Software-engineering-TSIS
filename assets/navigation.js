@@ -150,7 +150,19 @@ document.addEventListener('click', (event) => {
   }
 
   const section = destinations.get(link.hash.slice(1));
-  if (section) trackSection(section);
+  if (!section) return;
+
+  if (section === caseStudy) {
+    event.preventDefault();
+    if (window.location.hash !== link.hash) window.history.pushState(null, '', link.hash);
+    updateGalleryCurrent();
+    caseStudy.focus({ preventScroll: true });
+    trackSection(caseStudy);
+    caseStudy.scrollIntoView({ block: 'start' });
+    return;
+  }
+
+  trackSection(section);
 });
 
 function clearPendingSection() {
