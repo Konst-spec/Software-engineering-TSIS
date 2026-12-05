@@ -8,6 +8,8 @@ The separate `tsis-01-checkpoint-3-2026-12-05.zip` matched all 12 source files b
 
 ## Copy review
 
+This is a historical T5 record. The current CI-26, FR-06, AC-03, and TC-03 copy and checks are in the [README](../README.md). The current Java card describes independent Java OOP coursework, and sign-in remains a Basis contribution.
+
 - The English University System card now says “I implemented the sign-in logic.” The three cards describe independent Java OOP coursework and sign-in logic. Serialization remains pending source verification under CI-26, FR-06, AC-03, and TC-03.
 - The English biography now says “after completing an introductory Java course” to match the brief and the Kazakh and Russian wording.
 - Compared the biography, project contributions and status, navigation, language choices, Projects link, titles and descriptions, privacy statements, and Basis captions and alt text. Each language conveys the same facts. The Basis crop shows the title search, difficulty and status filters, and one matching demonstration test.

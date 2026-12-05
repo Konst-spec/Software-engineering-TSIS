@@ -9,6 +9,7 @@
   <link rel="alternate" hreflang="kk" href="/kk/">
   <link rel="alternate" hreflang="ru" href="/ru/">
   <link rel="alternate" hreflang="en" href="/en/">
+  <script src="/assets/theme.js"></script>
   <link rel="stylesheet" href="/assets/styles.css">
   <script src="/assets/navigation.js" defer></script>
 </head>
@@ -21,31 +22,46 @@
           <li><a href="#intro">Введение</a></li>
           <li><a href="#projects">Проекты</a></li>
           <li><a href="#about">Обо мне</a></li>
-          <li><a href="#education">Образование и учебные курсы</a></li>
-          <li><a href="#interests">Интересы и карьерные планы</a></li>
+          <li><a href="#skills">Навыки</a></li>
+          <li><a href="#education">Образование</a></li>
+          <li><a href="#interests">Интересы</a></li>
           <li><a href="#contact">Контакты</a></li>
         </ul>
       </nav>
-      <nav class="language-switch" aria-label="Выбрать язык">
-        <ul>
-          <li><a href="/kk/" lang="kk" hreflang="kk" data-language="kk">Қазақша</a></li>
-          <li><a href="/ru/" lang="ru" hreflang="ru" data-language="ru" aria-current="page">Русский</a></li>
-          <li><a href="/en/" lang="en" hreflang="en" data-language="en">English</a></li>
-        </ul>
-      </nav>
+      <div class="header-controls">
+        <nav class="language-switch" aria-label="Выбрать язык">
+          <ul>
+            <li><a href="/kk/" lang="kk" hreflang="kk" data-language="kk">Қазақша</a></li>
+            <li><a href="/ru/" lang="ru" hreflang="ru" data-language="ru" aria-current="page">Русский</a></li>
+            <li><a href="/en/" lang="en" hreflang="en" data-language="en">English</a></li>
+          </ul>
+        </nav>
+        <button class="theme-toggle" type="button" aria-pressed="false">Тёмная тема</button>
+      </div>
     </div>
   </header>
 
-  <main class="shell">
+  <main class="portfolio">
     <section class="intro" id="intro" aria-labelledby="intro-title" tabindex="-1">
-      <div class="intro-copy">
-        <h1 id="intro-title">Константин Болотнов</h1>
-        <p class="intro-program">Я учусь в КБТУ на программе «Информационные системы».</p>
-        <p>Я разрабатываю сайт онлайн-тестирования Basis и интересуюсь машинным обучением.</p>
-        <a class="project-link" href="#projects">Посмотреть проекты</a>
+      <div class="intro-profile">
+        <h1 id="intro-title"><span>Константин</span> <span>Болотнов</span></h1>
+        <div class="intro-copy">
+          <p class="intro-program">Я учусь в КБТУ на программе «Информационные системы».</p>
+          <a class="project-link" href="#projects">Посмотреть проекты</a>
+        </div>
+        <div class="profile-panel">
+          <p class="profile-title">Профиль</p>
+          <dl>
+            <div><dt>Начало</dt><dd>Я начал программировать на Java в школе.</dd></div>
+            <div><dt>Сейчас</dt><dd>Сейчас я разрабатываю Basis.</dd></div>
+            <div><dt>Цель</dt><dd>Хочу развивать навыки машинного и глубокого обучения.</dd></div>
+          </dl>
+        </div>
       </div>
+      <div class="poster-mark" aria-hidden="true" lang="en">PORTFOLIO</div>
       <figure class="intro-art">
-        <img src="/assets/hero-portrait.jpg" width="896" height="1200" alt="Синий пиксельный портрет Константина Болотнова, который поправляет очки." fetchpriority="high">
+        <img class="intro-art-light" src="/assets/hero-portrait.jpg" width="896" height="900" alt="Синий пиксельный портрет Константина Болотнова, который поправляет очки." fetchpriority="high">
+        <img class="intro-art-dark" src="/assets/hero-portrait-yellow.jpg" width="896" height="900" alt="Жёлтый пиксельный портрет Константина Болотнова, который поправляет очки." decoding="async">
       </figure>
     </section>
 
@@ -55,51 +71,177 @@
         <article class="project-card project-featured">
           <h3>Basis</h3>
           <p class="project-status is-active">В разработке</p>
-          <p>Проект по курсу «Основы информационных систем». Я создал основные страницы и реализовал регистрацию, вход, поиск и фильтрацию.</p>
-          <figure class="project-figure">
+          <p>Basis — сайт онлайн-тестирования, который я разрабатываю для курса «Основы информационных систем».</p>
+          <p>Я создал основные страницы и реализовал регистрацию, вход, поиск и фильтрацию.</p>
+          <div class="basis-gallery">
+            <nav class="gallery-controls" aria-label="Скриншоты Basis">
+              <a id="basis-all-tests" class="gallery-link" data-section-target href="#basis-all-tests" aria-controls="basis-view-all">Все тесты</a>
+              <a id="basis-search" class="gallery-link" data-section-target href="#basis-search" aria-controls="basis-view-search">Поиск</a>
+              <a id="basis-difficulty" class="gallery-link" data-section-target href="#basis-difficulty" aria-controls="basis-view-difficulty">Фильтр по сложности</a>
+            </nav>
             <div class="image-window">
               <div class="window-bar" aria-hidden="true"><span>Basis</span><span class="window-decoration"></span></div>
-              <img src="/assets/basis-search.jpg" width="742" height="311" alt="Поиск по названию, фильтры сложности и статуса и один найденный тест на сайте Basis — Basis Demo · Web Basics." decoding="async">
+              <div class="gallery-views">
+                <figure class="gallery-frame gallery-all" id="basis-view-all">
+                  <img src="/assets/basis-all-tests.jpg" width="742" height="311" alt="Список Basis со счётчиком из четырёх тестов и тремя видимыми карточками демотестов." decoding="async">
+                  <figcaption>Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.</figcaption>
+                </figure>
+                <figure class="gallery-frame gallery-search" id="basis-view-search">
+                  <img src="/assets/basis-search.jpg" width="742" height="311" alt="Поиск по названию в Basis и один результат — Basis Demo · Web Basics." decoding="async">
+                  <figcaption>Поиск по названию оставляет один подходящий тест.</figcaption>
+                </figure>
+                <figure class="gallery-frame gallery-difficulty" id="basis-view-difficulty">
+                  <img src="/assets/basis-difficulty.jpg" width="742" height="311" alt="В Basis выбран средний уровень сложности и показан один тест — Basis Demo · Данные и SQL." decoding="async">
+                  <figcaption>После выбора среднего уровня сложности остаётся один подходящий тест.</figcaption>
+                </figure>
+              </div>
             </div>
-            <figcaption>Поиск и фильтры на сайте Basis и один найденный тест.</figcaption>
-          </figure>
+          </div>
         </article>
-        <article class="project-card project-companion">
+        <article class="project-card project-companion" id="university-system" data-section-target tabindex="-1">
           <h3>Университетская система</h3>
           <p class="project-status">Индивидуальный учебный проект</p>
-          <p>Я самостоятельно разработал эту университетскую систему на Java для курса «Объектно-ориентированное программирование». Я реализовал логику входа в систему.</p>
+          <p>Я самостоятельно разработал эту университетскую систему на Java для курса «Объектно-ориентированное программирование».</p>
+        </article>
+        <article class="project-card project-case-study" id="term-deposit-prediction" data-section-target aria-labelledby="term-deposit-title" tabindex="-1">
+          <div class="case-study-copy">
+            <h3 id="term-deposit-title">Прогнозирование открытия срочных вкладов</h3>
+            <p class="project-status">Командный учебный проект</p>
+            <p>Наша команда использовала набор данных UCI Bank Marketing, чтобы предсказать, откроет ли клиент срочный вклад.</p>
+            <p>Я визуализировал данные для их предварительного анализа, реализовал дерево решений и оценил его качество. Я сравнил дерево без ограничения глубины с деревом, максимальная глубина которого равна 15.</p>
+            <p>На отложенной тестовой выборке дерево с максимальной глубиной 15 показало F1 0,33 и полноту 0,24 для положительного класса.</p>
+          </div>
+          <figure class="project-chart">
+            <img src="/assets/term-deposit-campaign-outcome.png" width="864" height="684" alt="Столбчатая диаграмма доли открытых срочных вкладов по исходу предыдущей кампании. Неудача — около 13%, другой исход — 17%, успех — 65%, неизвестный исход — 9%." loading="lazy" decoding="async">
+            <figcaption>
+              <p>Доля клиентов, открывших срочный вклад, по исходу предыдущей кампании. После успешной кампании доля составила около 65%, при неизвестном исходе — около 9%.</p>
+              <p>Источник данных — <a href="https://doi.org/10.24432/C5K306">Bank Marketing</a>, UCI Machine Learning Repository (Moro, Rita и Cortez, 2014, CC BY 4.0).</p>
+            </figcaption>
+          </figure>
         </article>
       </div>
     </section>
 
-    <section class="detail-row" id="about" aria-labelledby="about-title" tabindex="-1">
+    <section class="editorial-section" id="about" aria-labelledby="about-title" tabindex="-1">
       <h2 id="about-title">Обо мне</h2>
-      <div class="detail-copy about-copy">
+      <div class="about-layout">
+        <div class="about-narrative">
         <figure class="about-portrait">
           <img src="/assets/about-portrait.jpg" width="360" height="480" alt="Портрет Константина Болотнова." loading="lazy" decoding="async">
         </figure>
-        <p>Я заинтересовался программированием после того, как прошёл вводный курс по Java в школе.</p>
+          <ol class="about-story" role="list">
+            <li><h3>Школа</h3><p>Я учился в школе № 50 в Алматы и заинтересовался программированием после вводного курса по Java.</p></li>
+            <li><h3>КБТУ</h3><p>Я учусь в КБТУ на программе «Информационные системы».</p></li>
+            <li><h3>Сейчас</h3><p>Я разрабатываю сайт онлайн-тестирования Basis для курса «Основы информационных систем».</p></li>
+          </ol>
+        </div>
+        <dl class="about-facts">
+          <div><dt>Образование</dt><dd>КБТУ · Информационные системы</dd></div>
+          <div><dt>Вне учёбы</dt><dd>Спортзал и шахматы</dd></div>
+          <div><dt>Следующая цель</dt><dd>Найти стажировку и глубже изучить машинное обучение.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section class="skills-section" id="skills" aria-labelledby="skills-title" tabindex="-1">
+      <h2 id="skills-title">Навыки</h2>
+      <div class="skills-grid">
+        <div class="skill-group">
+          <h3>Программирование</h3>
+          <ul class="skill-pills" role="list">
+            <li><a class="skill-pill" href="#university-system">Java</a></li>
+            <li><span class="skill-pill">Python</span></li>
+            <li><span class="skill-pill">JavaScript</span></li>
+            <li><span class="skill-pill">C++ (основы)</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Веб-разработка</h3>
+          <ul class="skill-pills" role="list">
+            <li><span class="skill-pill">CSS</span></li>
+            <li><span class="skill-pill">Angular</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Практика работы с данными и машинного обучения</h3>
+          <p class="skill-context">Использую эти инструменты, когда изучаю машинное обучение.</p>
+          <ul class="skill-pills" role="list">
+            <li><span class="skill-pill">pandas</span></li>
+            <li><a class="skill-pill" href="#term-deposit-prediction">scikit-learn</a></li>
+            <li><span class="skill-pill">JupyterLab</span></li>
+          </ul>
+        </div>
+        <div class="skill-group">
+          <h3>Мой вклад в проекты</h3>
+          <p class="skill-context"><strong>Basis</strong></p>
+          <ul class="skill-pills" role="list">
+            <li><a class="skill-pill" href="#basis-all-tests">Веб-страницы</a></li>
+            <li><span class="skill-pill">Регистрация и вход</span></li>
+            <li><a class="skill-pill" href="#basis-search">Поиск</a></li>
+            <li><a class="skill-pill" href="#basis-difficulty">Фильтрация</a></li>
+          </ul>
+          <ul class="skill-pills" role="list">
+            <li><a class="skill-pill" href="#university-system">Самостоятельный проект по ООП на Java</a></li>
+          </ul>
+        </div>
       </div>
     </section>
 
     <section class="detail-row" id="education" aria-labelledby="education-title" tabindex="-1">
       <h2 id="education-title">Образование и учебные курсы</h2>
-      <div class="detail-copy">
+      <div class="detail-copy education-copy">
         <p><strong>КБТУ, программа «Информационные системы»</strong></p>
         <p>Я учился в школе № 50 в Алматы.</p>
-        <ul class="course-list">
-          <li>Объектно-ориентированное программирование</li>
-          <li>Алгоритмы и структуры данных</li>
-          <li>Хранение и анализ данных</li>
-        </ul>
+        <div class="course-grid">
+          <div>
+            <h3>Программирование и веб-разработка</h3>
+            <ul class="course-list">
+              <li>Основы программирования I</li>
+              <li>Основы программирования II</li>
+              <li><a href="#university-system">Объектно-ориентированное программирование и проектирование</a></li>
+              <li>Веб-разработка</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Информатика и системы</h3>
+            <ul class="course-list">
+              <li>Алгоритмы и структуры данных</li>
+              <li>Архитектура компьютеров</li>
+              <li>ИТ-инфраструктура и компьютерные сети</li>
+              <li>Информационные и коммуникационные технологии</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Данные</h3>
+            <ul class="course-list">
+              <li>Базы данных</li>
+              <li>Хранение и анализ данных</li>
+              <li>Статистика</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Математика</h3>
+            <ul class="course-list">
+              <li>Дискретные структуры</li>
+              <li>Линейная алгебра для инженеров</li>
+              <li>Математический анализ 1</li>
+            </ul>
+          </div>
+        </div>
       </div>
     </section>
 
     <section class="detail-row" id="interests" aria-labelledby="interests-title" tabindex="-1">
       <h2 id="interests-title">Интересы и карьерные планы</h2>
-      <div class="detail-copy">
-        <p>Я хожу в спортзал и недавно начал учиться играть в шахматы.</p>
-        <p>Я хочу стать разработчиком в области машинного обучения, изучать глубокое обучение и найти стажировку в технологической компании.</p>
+      <div class="interest-grid">
+        <div class="interests-copy">
+          <h3>Вне учёбы</h3>
+          <p>Я хожу в спортзал и недавно начал учиться играть в шахматы.</p>
+        </div>
+        <div class="interests-copy">
+          <h3>Дальнейшие планы</h3>
+          <p>Я хочу стать разработчиком в области машинного обучения, изучать глубокое обучение и найти стажировку в технологической компании.</p>
+        </div>
       </div>
     </section>
 
