@@ -438,6 +438,13 @@ h3 {
 
 .basis-gallery { margin-block-start: clamp(1rem, 2.5vw, 1.5rem); }
 
+.project-grid [hidden] { display: none; }
+
+.gallery-unavailable {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
 .gallery-controls {
   position: relative;
   display: flex;

@@ -3,6 +3,9 @@ const sections = Array.from(document.querySelectorAll('main > section[id]'));
 const nestedTargets = [...document.querySelectorAll('[data-section-target][id]')];
 const destinations = new Map([...sections, ...nestedTargets].map((element) => [element.id, element]));
 const caseStudy = document.querySelector('.project-case-study');
+const galleryWindow = document.querySelector('.basis-gallery .image-window');
+const galleryNotice = document.querySelector('.gallery-unavailable');
+const projectImages = [...document.querySelectorAll('.project-grid img')];
 const galleryLinks = [...document.querySelectorAll('.gallery-link')];
 const languageLinks = document.querySelectorAll('[data-language]');
 const introduction = sections[0];
@@ -59,6 +62,23 @@ function updateGalleryCurrent() {
     if (link === selected) link.setAttribute('aria-current', 'true');
     else link.removeAttribute('aria-current');
   }
+  const imageUnavailable = document.getElementById(selected.getAttribute('aria-controls')).hidden;
+  galleryWindow.hidden = imageUnavailable;
+  galleryNotice.hidden = !imageUnavailable;
+}
+
+function hideUnavailableImage(image) {
+  if (!image.complete || image.naturalWidth > 0) return;
+
+  const figure = image.closest('figure');
+  if (figure.classList.contains('gallery-frame')) {
+    figure.hidden = true;
+    updateGalleryCurrent();
+    return;
+  }
+
+  image.hidden = true;
+  figure.querySelector('figcaption > p').hidden = true;
 }
 
 function updateLanguageLinks() {
@@ -142,6 +162,11 @@ function reviewLayout() {
   if (anchoredSection && !anchoredSection.inPlace) showSection(anchoredSection.section);
   else updateLanguageLinks();
 }
+
+document.addEventListener('error', (event) => {
+  if (projectImages.includes(event.target)) hideUnavailableImage(event.target);
+}, true);
+for (const image of projectImages) hideUnavailableImage(image);
 
 measureHeader();
 updateGalleryCurrent();

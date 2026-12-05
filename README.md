@@ -9,7 +9,7 @@ The portfolio presents the same seven sections in Kazakh, Russian, and English. 
 From the repository root, run the following with Python 3 installed.
 
 ```powershell
-python -m http.server 8000 --bind 127.0.0.1
+python preview.py
 ```
 
 Open [the Russian-default entry page](http://127.0.0.1:8000/) or go directly to [Kazakh](http://127.0.0.1:8000/kk/), [Russian](http://127.0.0.1:8000/ru/), or [English](http://127.0.0.1:8000/en/). Press `Ctrl+C` to stop the server. The site uses system fonts and requires no package installation or build step.
@@ -19,6 +19,7 @@ Open [the Russian-default entry page](http://127.0.0.1:8000/) or go directly to 
 | Path | Purpose |
 |---|---|
 | `index.html` | Provisional Russian entry route with a direct language link. |
+| `404.html`, `preview.py` | Recovery page with links to all languages and a Python standard-library loopback preview. |
 | `kk/index.html`, `ru/index.html`, `en/index.html` | Localized HTML, metadata, headings, project copy, and privacy statement. |
 | `assets/styles.css` | Shared typography, grid, responsive layout, and focus styles. |
 | `assets/navigation.js` | Shared section tracking and language-link updates. |
@@ -66,7 +67,7 @@ This section records the checks of the original Checkpoint 3 prototype.
 - Confirmation of the provisional Russian default and review of the localized wording.
 - Source evidence for serialization before adding that contribution to the public copy or marking it verified under the existing IDs.
 - Any further project screenshots and their publication permissions. See the asset register for the Basis image review.
-- The free InfinityFree address, public deployment checks, and screenshots of the launched portfolio.
+- The free InfinityFree address, public deployment checks, and screenshots of the launched portfolio. Configure the host to serve the static `404.html` with HTTP status 404 and verify an unknown path after deployment.
 
 ## Content still pending
 
