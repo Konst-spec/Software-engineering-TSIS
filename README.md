@@ -14,6 +14,33 @@ python preview.py
 
 Open [the Russian-default entry page](http://127.0.0.1:8000/) or go directly to [Kazakh](http://127.0.0.1:8000/kk/), [Russian](http://127.0.0.1:8000/ru/), or [English](http://127.0.0.1:8000/en/). Press `Ctrl+C` to stop the server. The site uses system fonts and requires no package installation or build step.
 
+## Public upload list
+
+Copy these files into the InfinityFree document root, keeping the paths shown.
+
+```text
+index.html
+404.html
+kk/index.html
+ru/index.html
+en/index.html
+assets/about-portrait.jpg
+assets/basis-all-tests.jpg
+assets/basis-difficulty.jpg
+assets/basis-search.jpg
+assets/hero-cutout-mask.png
+assets/hero-portrait-yellow.jpg
+assets/hero-portrait.jpg
+assets/navigation.js
+assets/pixelify-sans-bold.woff2
+assets/pixelify-sans-OFL.txt
+assets/styles.css
+assets/term-deposit-campaign-outcome.png
+assets/theme.js
+```
+
+Keep Git metadata, repository documentation, evidence, preview tools, and private coursework sources outside the public document root. Use the host's error-page configuration to return the static `404.html` with HTTP status 404. Verify the hosted file inventory, error-page mapping, HTTPS, and performance during T8.
+
 ## File structure
 
 | Path | Purpose |

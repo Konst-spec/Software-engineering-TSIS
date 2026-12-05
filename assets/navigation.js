@@ -81,10 +81,10 @@ function hideUnavailableImage(image) {
   figure.querySelector('figcaption > p').hidden = true;
 }
 
-function updateLanguageLinks() {
-  const section = sectionAtReadingLine();
+function updateLanguageLinks(target) {
+  const section = target ?? sectionAtReadingLine();
   let destination = section;
-  if (section.id === 'projects') {
+  if (!target && section.id === 'projects') {
     const { top, bottom } = caseStudy.getBoundingClientRect();
     const readingLine = headerOffset + 8;
     destination = top <= readingLine && readingLine < bottom
@@ -134,7 +134,7 @@ document.addEventListener('click', (event) => {
   const link = event.target.closest('a');
   if (!link) return;
 
-  if (link.hasAttribute('data-language')) updateLanguageLinks();
+  if (link.hasAttribute('data-language')) updateLanguageLinks(pendingSection);
 
   const isPlainClick = event.button === 0 && !event.metaKey && !event.ctrlKey && !event.shiftKey && !event.altKey;
   if (!isPlainClick || event.defaultPrevented || !link.getAttribute('href')?.startsWith('#')) return;
@@ -199,5 +199,11 @@ window.addEventListener('scrollend', () => {
 });
 window.addEventListener('wheel', clearPendingSection, { passive: true });
 window.addEventListener('touchmove', clearPendingSection, { passive: true });
+const scrollKeys = new Set(['ArrowUp', 'ArrowDown', 'PageUp', 'PageDown', 'Home', 'End', ' ']);
+window.addEventListener('keydown', (event) => {
+  if (event.defaultPrevented || event.altKey || !scrollKeys.has(event.key)) return;
+  if (event.key === ' ' && event.target instanceof Element && event.target.closest('button')) return;
+  clearPendingSection();
+});
 const headerObserver = new ResizeObserver(reviewLayout);
 headerObserver.observe(header);
