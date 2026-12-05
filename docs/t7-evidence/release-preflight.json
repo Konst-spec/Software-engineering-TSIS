@@ -1,0 +1,681 @@
+{
+  "commit": "2ae2229d31bb60dfb418fd50a159462f8ad25b7c",
+  "source": "Git archive of the named commit, staged locally using only the README public upload list",
+  "expected": "Every public file is present, every local HTML and CSS reference resolves, and every public file is served unchanged",
+  "files": {
+    "index.html": {
+      "bytes": 544,
+      "sha256": "3a1514566acc7bde230a52dbbb07e5379812ef42becf05f1f713965510026093",
+      "http_status": 200
+    },
+    "404.html": {
+      "bytes": 643,
+      "sha256": "b7a9d3e540aff6475bf24c87fa2baf3fab82ac76eb16a3a2be63badbb705b051",
+      "http_status": 200
+    },
+    "kk/index.html": {
+      "bytes": 18153,
+      "sha256": "4c0e2fda81e6761e4684f6dffafb8cce80b6974c47f1a65ffc392bfec8d79ee9",
+      "http_status": 200
+    },
+    "ru/index.html": {
+      "bytes": 17892,
+      "sha256": "0f030c13d7c1107594bcf0818b40ee6c0391b3b9292e811da77b2361913e0e2d",
+      "http_status": 200
+    },
+    "en/index.html": {
+      "bytes": 14275,
+      "sha256": "62efc7c4487a6ef668561e0f463e661ed0f63b7a08475a186d9e239aa44cf4c6",
+      "http_status": 200
+    },
+    "assets/about-portrait.jpg": {
+      "bytes": 30401,
+      "sha256": "95724d64cbc8f4c09b70e72f89ac032f9953f55d2e08e9b28ba25d648899b41b",
+      "http_status": 200
+    },
+    "assets/basis-all-tests.jpg": {
+      "bytes": 30847,
+      "sha256": "3dffa543c9a1f3773f64dcedfe56315e8512020f397fbadfbcedd1ce7fdffe0b",
+      "http_status": 200
+    },
+    "assets/basis-difficulty.jpg": {
+      "bytes": 20702,
+      "sha256": "8d225aaabcc1d40ce1a7772266e15f693f1ec440f1d07edd1ac9400c50178285",
+      "http_status": 200
+    },
+    "assets/basis-search.jpg": {
+      "bytes": 14645,
+      "sha256": "71cbacce929a8fcf9f8db3a3cf48b583dbeae3e629ad1762d70dbfbfbc31a181",
+      "http_status": 200
+    },
+    "assets/hero-cutout-mask.png": {
+      "bytes": 10123,
+      "sha256": "5a9f1a049e0cd6777fe20d542d2d0f76fedcda1efe5357d8c2de416b8fce6843",
+      "http_status": 200
+    },
+    "assets/hero-portrait-yellow.jpg": {
+      "bytes": 186042,
+      "sha256": "f62cef9b3fcbbb81a119ff70aa6a321ddf0e94702615404bbe336261fa9f4cd2",
+      "http_status": 200
+    },
+    "assets/hero-portrait.jpg": {
+      "bytes": 213328,
+      "sha256": "43b5988d2872dbb2952d928156eeab297b533f8d72cd8110aaf7e8a0a84ab59a",
+      "http_status": 200
+    },
+    "assets/navigation.js": {
+      "bytes": 7499,
+      "sha256": "f1c8ec72939b3ba21ab4aa91f33e4e172d58655e2378065c2e59a04983e0635f",
+      "http_status": 200
+    },
+    "assets/pixelify-sans-bold.woff2": {
+      "bytes": 7904,
+      "sha256": "c836cfa5c0e9d62ea9b890e0418d52a6004149090a521cd198a8c09f5d5ab893",
+      "http_status": 200
+    },
+    "assets/pixelify-sans-OFL.txt": {
+      "bytes": 4488,
+      "sha256": "b66ba46f511a851ab09998b5a5a9fdbb102545a3864cb993095e1745996873a7",
+      "http_status": 200
+    },
+    "assets/styles.css": {
+      "bytes": 18964,
+      "sha256": "bbe1d05097b65316a739b50cb5c20d7a3510bf85f3e81253125b1ed7adc9bc3f",
+      "http_status": 200
+    },
+    "assets/term-deposit-campaign-outcome.png": {
+      "bytes": 55627,
+      "sha256": "f15b2bcf6902a4eba60d045213dcad3c0c187dad88d5b4022daf4b121f2e8c57",
+      "http_status": 200
+    },
+    "assets/theme.js": {
+      "bytes": 1092,
+      "sha256": "2d21ba42736bfdf88ab7d8d211efe237baffe03d21011a67c6518962dceffcd7",
+      "http_status": 200
+    }
+  },
+  "local_references": [
+    {
+      "from": "index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "index.html",
+      "url": "/assets/styles.css",
+      "file": "assets/styles.css"
+    },
+    {
+      "from": "index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "404.html",
+      "url": "/assets/styles.css",
+      "file": "assets/styles.css"
+    },
+    {
+      "from": "404.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "404.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "404.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/theme.js",
+      "file": "assets/theme.js"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/styles.css",
+      "file": "assets/styles.css"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/navigation.js",
+      "file": "assets/navigation.js"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#intro",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#intro",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#projects",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#about",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#skills",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#education",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#interests",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#contact",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#projects",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/hero-portrait.jpg",
+      "file": "assets/hero-portrait.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/hero-portrait-yellow.jpg",
+      "file": "assets/hero-portrait-yellow.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-all-tests",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-search",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-difficulty",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/basis-all-tests.jpg",
+      "file": "assets/basis-all-tests.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/basis-search.jpg",
+      "file": "assets/basis-search.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/basis-difficulty.jpg",
+      "file": "assets/basis-difficulty.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/term-deposit-campaign-outcome.png",
+      "file": "assets/term-deposit-campaign-outcome.png"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "/assets/about-portrait.jpg",
+      "file": "assets/about-portrait.jpg"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#university-system",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#term-deposit-prediction",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-all-tests",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-search",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#basis-difficulty",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#university-system",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "kk/index.html",
+      "url": "#university-system",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/theme.js",
+      "file": "assets/theme.js"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/styles.css",
+      "file": "assets/styles.css"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/navigation.js",
+      "file": "assets/navigation.js"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#intro",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#intro",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#projects",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#about",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#skills",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#education",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#interests",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#contact",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#projects",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/hero-portrait.jpg",
+      "file": "assets/hero-portrait.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/hero-portrait-yellow.jpg",
+      "file": "assets/hero-portrait-yellow.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-all-tests",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-search",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-difficulty",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/basis-all-tests.jpg",
+      "file": "assets/basis-all-tests.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/basis-search.jpg",
+      "file": "assets/basis-search.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/basis-difficulty.jpg",
+      "file": "assets/basis-difficulty.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/term-deposit-campaign-outcome.png",
+      "file": "assets/term-deposit-campaign-outcome.png"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "/assets/about-portrait.jpg",
+      "file": "assets/about-portrait.jpg"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#university-system",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#term-deposit-prediction",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-all-tests",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-search",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#basis-difficulty",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#university-system",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "ru/index.html",
+      "url": "#university-system",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/theme.js",
+      "file": "assets/theme.js"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/styles.css",
+      "file": "assets/styles.css"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/navigation.js",
+      "file": "assets/navigation.js"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#intro",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#intro",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#projects",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#about",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#skills",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#education",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#interests",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#contact",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/kk/",
+      "file": "kk/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/ru/",
+      "file": "ru/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/en/",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#projects",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/hero-portrait.jpg",
+      "file": "assets/hero-portrait.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/hero-portrait-yellow.jpg",
+      "file": "assets/hero-portrait-yellow.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-all-tests",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-search",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-difficulty",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/basis-all-tests.jpg",
+      "file": "assets/basis-all-tests.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/basis-search.jpg",
+      "file": "assets/basis-search.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/basis-difficulty.jpg",
+      "file": "assets/basis-difficulty.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/term-deposit-campaign-outcome.png",
+      "file": "assets/term-deposit-campaign-outcome.png"
+    },
+    {
+      "from": "en/index.html",
+      "url": "/assets/about-portrait.jpg",
+      "file": "assets/about-portrait.jpg"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#university-system",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#term-deposit-prediction",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-all-tests",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-search",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#basis-difficulty",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#university-system",
+      "file": "en/index.html"
+    },
+    {
+      "from": "en/index.html",
+      "url": "#university-system",
+      "file": "en/index.html"
+    },
+    {
+      "from": "assets/styles.css",
+      "url": "/assets/pixelify-sans-bold.woff2",
+      "file": "assets/pixelify-sans-bold.woff2"
+    },
+    {
+      "from": "assets/styles.css",
+      "url": "/assets/hero-cutout-mask.png",
+      "file": "assets/hero-cutout-mask.png"
+    },
+    {
+      "from": "assets/styles.css",
+      "url": "/assets/hero-cutout-mask.png",
+      "file": "assets/hero-cutout-mask.png"
+    }
+  ],
+  "fixture_modes": {
+    "8090": "normal",
+    "8091": "scripts blocked and images available",
+    "8092": "scripts enabled and two images return 404",
+    "8093": "scripts blocked and two images return 404"
+  },
+  "scope": "Local packaging and loopback HTTP only. Deployed HTTPS, custom 404 mapping, and performance remain for T8."
+}

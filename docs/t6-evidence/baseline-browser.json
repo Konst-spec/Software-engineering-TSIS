@@ -1,0 +1,4149 @@
+{
+  "build": "ee070a54bbebf96f110e80ad85197cfded7f3d0b",
+  "browser": "ChatGPT in-app browser on Windows",
+  "root": "http://127.0.0.1:8000/ru/",
+  "layout": [
+    [
+      320,
+      {
+        "bad": [],
+        "client": 305,
+        "controls": 11,
+        "header": 151,
+        "lang": "kk",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      320,
+      {
+        "bad": [],
+        "client": 305,
+        "controls": 11,
+        "header": 151,
+        "lang": "ru",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      320,
+      {
+        "bad": [],
+        "client": 305,
+        "controls": 11,
+        "header": 151,
+        "lang": "en",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      390,
+      {
+        "bad": [],
+        "client": 375,
+        "controls": 11,
+        "header": 116,
+        "lang": "kk",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      390,
+      {
+        "bad": [],
+        "client": 375,
+        "controls": 11,
+        "header": 116,
+        "lang": "ru",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      390,
+      {
+        "bad": [],
+        "client": 375,
+        "controls": 11,
+        "header": 116,
+        "lang": "en",
+        "navRows": [
+          10,
+          40
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      768,
+      {
+        "bad": [],
+        "client": 753,
+        "controls": 11,
+        "header": 91,
+        "lang": "kk",
+        "navRows": [
+          10
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      768,
+      {
+        "bad": [],
+        "client": 753,
+        "controls": 11,
+        "header": 91,
+        "lang": "ru",
+        "navRows": [
+          10
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      768,
+      {
+        "bad": [],
+        "client": 753,
+        "controls": 11,
+        "header": 91,
+        "lang": "en",
+        "navRows": [
+          10
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1150,
+      {
+        "bad": [],
+        "client": 1135,
+        "controls": 11,
+        "header": 55,
+        "lang": "kk",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1150,
+      {
+        "bad": [],
+        "client": 1135,
+        "controls": 11,
+        "header": 55,
+        "lang": "ru",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1150,
+      {
+        "bad": [],
+        "client": 1135,
+        "controls": 11,
+        "header": 55,
+        "lang": "en",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1200,
+      {
+        "bad": [],
+        "client": 1185,
+        "controls": 11,
+        "header": 55,
+        "lang": "kk",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1200,
+      {
+        "bad": [],
+        "client": 1185,
+        "controls": 11,
+        "header": 55,
+        "lang": "ru",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1200,
+      {
+        "bad": [],
+        "client": 1185,
+        "controls": 11,
+        "header": 55,
+        "lang": "en",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1250,
+      {
+        "bad": [],
+        "client": 1235,
+        "controls": 11,
+        "header": 55,
+        "lang": "kk",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1250,
+      {
+        "bad": [],
+        "client": 1235,
+        "controls": 11,
+        "header": 55,
+        "lang": "ru",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1250,
+      {
+        "bad": [],
+        "client": 1235,
+        "controls": 11,
+        "header": 55,
+        "lang": "en",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1366,
+      {
+        "bad": [],
+        "client": 1351,
+        "controls": 11,
+        "header": 55,
+        "lang": "kk",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1366,
+      {
+        "bad": [],
+        "client": 1351,
+        "controls": 11,
+        "header": 55,
+        "lang": "ru",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ],
+    [
+      1366,
+      {
+        "bad": [],
+        "client": 1351,
+        "controls": 11,
+        "header": 55,
+        "lang": "en",
+        "navRows": [
+          13
+        ],
+        "overflow": 0,
+        "within": true
+      }
+    ]
+  ],
+  "content": {
+    "kk": {
+      "alt": [
+        "Basis тізімінде төрт тест табылғаны жазылған және үш демотест карточкасы көрінеді.",
+        "Basis сайтында атауы бойынша іздеу нәтижесі — Basis Demo · Web Basics.",
+        "Basis сайтында орташа қиындық таңдалған және Basis Demo · Данные и SQL тесті көрсетілген.",
+        "Алдыңғы науқан нәтижесі бойынша мерзімді салым ашу үлесінің бағанды диаграммасы. Сәтсіз нәтиже — шамамен 13%, басқа нәтиже — 17%, сәтті нәтиже — 65%, белгісіз нәтиже — 9%."
+      ],
+      "charset": "UTF-8",
+      "copy": [
+        "Мен туралы\nМектеп\n\nАлматы қаласындағы № 50 мектепте оқыдым. Java бойынша кіріспе курсын аяқтағаннан кейін бағдарламалауға қызыға бастадым.\n\nҚБТУ\n\nМен ҚБТУ-да «Ақпараттық жүйелер» бағдарламасы бойынша оқимын.\n\nҚазір\n\n«Ақпараттық жүйелер негіздері» пәні үшін Basis онлайн тестілеу сайтын әзірлеп жатырмын.\n\nБілім\nҚБТУ · Ақпараттық жүйелер\nСабақтан тыс\nСпортзал және шахмат\nКелесі мақсат\nТағылымдама тауып, машиналық оқытуды тереңірек үйрену.",
+        "Білім және оқу пәндері\n\nҚБТУ, «Ақпараттық жүйелер» бағдарламасы\n\nАлматы қаласындағы № 50 мектепте оқыдым.\n\nБағдарламалау және веб-әзірлеу\nБағдарламалау негіздері I\nБағдарламалау негіздері II\nОбъектіге бағытталған бағдарламалау және жобалау\nВеб-әзірлеу\nИнформатика және жүйелер\nАлгоритмдер және деректер құрылымдары\nКомпьютер архитектурасы\nАТ инфрақұрылымы және компьютерлік желілер\nАқпараттық-коммуникациялық технологиялар\nДеректер\nДерекқорлар\nДеректерді сақтау және талдау\nСтатистика\nМатематика\nДискретті құрылымдар\nИнженерлерге арналған сызықтық алгебра\nМатематикалық талдау 1",
+        "Қызығушылықтар мен кәсіби жоспарлар\nСабақтан тыс\n\nСпортзалға барамын, жақында шахмат ойнауды үйрене бастадым.\n\nАлдағы жоспарлар\n\nМашиналық оқыту саласында әзірлеуші болғым келеді. Терең оқытуды үйреніп, технологиялық компанияда тағылымдамадан өткім келеді.",
+        "Basis\n\nӘзірленуде\n\nBasis — «Ақпараттық жүйелер негіздері» пәні үшін әзірлеп жатқан онлайн тестілеу сайтым.\n\nСайттың негізгі беттерін жасадым, тіркелу, жүйеге кіру, іздеу және сүзгілеу мүмкіндіктерін қостым.\n\nБарлық тесттер\nІздеу\nҚиындық сүзгісі\nBasis\nСүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.\nУниверситет жүйесі\n\nЖеке оқу жобасы\n\nБұл университет жүйесін «Объектіге бағытталған бағдарламалау» пәні үшін Java тілінде өз бетімше әзірледім.\n\nМерзімді салым ашуды болжау\n\nТоптық оқу жобасы\n\nТобымыз клиенттің мерзімді салым ашатынын болжау үшін UCI Bank Marketing деректер жиынын қолданды.\n\nМен деректерді зерттеу үшін визуализациялар жасадым, шешім ағашын іске асырып, сапасын бағаладым. Тереңдігі шектелмеген ағашты ең үлкен тереңдігі 15 болатын ағашпен салыстырдым.\n\nБөлек қалдырылған тест жиынында ең үлкен тереңдігі 15 болатын ағаш оң класс үшін F1 көрсеткіші бойынша 0,33, ал толықтық бойынша 0,24 нәтижесін көрсетті.\n\nАлдыңғы науқан нәтижесі бойынша мерзімді салым ашқан клиенттердің үлесі. Сәтті нәтижеден кейін үлес шамамен 65%, ал алдыңғы нәтиже белгісіз болғанда шамамен 9% болды.\n\nДереккөз — Bank Marketing, UCI Machine Learning Repository (Moro, Rita және Cortez, 2014, CC BY 4.0).",
+        "Байланыс\n\nGitHub профилін ашу\n\nБұл портфолиода байланыс формалары мен аналитика құралдары қолданылмайды. Байланыс сілтемесі GitHub сайтын ашады. Ол жерде GitHub-тың құпиялық саясаты қолданылады."
+      ],
+      "description": "ҚБТУ-дың «Ақпараттық жүйелер» бағдарламасының студенті Константин Болотновтың оқу жобалары мен кәсіби мақсаттары.",
+      "github": "https://github.com/Konst-spec",
+      "heading": "Константин Болотнов",
+      "ids": [
+        "intro",
+        "projects",
+        "about",
+        "skills",
+        "education",
+        "interests",
+        "contact"
+      ],
+      "locale": "kk",
+      "title": "Константин Болотнов — студенттік портфолио"
+    },
+    "ru": {
+      "alt": [
+        "Список Basis со счётчиком из четырёх тестов и тремя видимыми карточками демотестов.",
+        "Поиск по названию в Basis и один результат — Basis Demo · Web Basics.",
+        "В Basis выбран средний уровень сложности и показан один тест — Basis Demo · Данные и SQL.",
+        "Столбчатая диаграмма доли открытых срочных вкладов по исходу предыдущей кампании. Неудача — около 13%, другой исход — 17%, успех — 65%, неизвестный исход — 9%."
+      ],
+      "charset": "UTF-8",
+      "copy": [
+        "Обо мне\nШкола\n\nЯ учился в школе № 50 в Алматы и заинтересовался программированием после вводного курса по Java.\n\nКБТУ\n\nЯ учусь в КБТУ на программе «Информационные системы».\n\nСейчас\n\nЯ разрабатываю сайт онлайн-тестирования Basis для курса «Основы информационных систем».\n\nОбразование\nКБТУ · Информационные системы\nВне учёбы\nСпортзал и шахматы\nСледующая цель\nНайти стажировку и глубже изучить машинное обучение.",
+        "Образование и учебные курсы\n\nКБТУ, программа «Информационные системы»\n\nЯ учился в школе № 50 в Алматы.\n\nПрограммирование и веб-разработка\nОсновы программирования I\nОсновы программирования II\nОбъектно-ориентированное программирование и проектирование\nВеб-разработка\nИнформатика и системы\nАлгоритмы и структуры данных\nАрхитектура компьютеров\nИТ-инфраструктура и компьютерные сети\nИнформационные и коммуникационные технологии\nДанные\nБазы данных\nХранение и анализ данных\nСтатистика\nМатематика\nДискретные структуры\nЛинейная алгебра для инженеров\nМатематический анализ 1",
+        "Интересы и карьерные планы\nВне учёбы\n\nЯ хожу в спортзал и недавно начал учиться играть в шахматы.\n\nДальнейшие планы\n\nЯ хочу стать разработчиком в области машинного обучения, изучать глубокое обучение и найти стажировку в технологической компании.",
+        "Basis\n\nВ разработке\n\nBasis — сайт онлайн-тестирования, который я разрабатываю для курса «Основы информационных систем».\n\nЯ создал основные страницы и реализовал регистрацию, вход, поиск и фильтрацию.\n\nВсе тесты\nПоиск\nФильтр по сложности\nBasis\nБез фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.\nУниверситетская система\n\nИндивидуальный учебный проект\n\nЯ самостоятельно разработал эту университетскую систему на Java для курса «Объектно-ориентированное программирование».\n\nПрогнозирование открытия срочных вкладов\n\nКомандный учебный проект\n\nНаша команда использовала набор данных UCI Bank Marketing, чтобы предсказать, откроет ли клиент срочный вклад.\n\nЯ визуализировал данные для их предварительного анализа, реализовал дерево решений и оценил его качество. Я сравнил дерево без ограничения глубины с деревом, максимальная глубина которого равна 15.\n\nНа отложенной тестовой выборке дерево с максимальной глубиной 15 показало F1 0,33 и полноту 0,24 для положительного класса.\n\nДоля клиентов, открывших срочный вклад, по исходу предыдущей кампании. После успешной кампании доля составила около 65%, при неизвестном исходе — около 9%.\n\nИсточник данных — Bank Marketing, UCI Machine Learning Repository (Moro, Rita и Cortez, 2014, CC BY 4.0).",
+        "Контакты\n\nОткрыть профиль на GitHub\n\nВ этом портфолио нет контактных форм и инструментов аналитики. Ссылка для связи ведёт на GitHub, где действует политика конфиденциальности GitHub."
+      ],
+      "description": "Учебные проекты и карьерные планы Константина Болотнова, студента программы «Информационные системы» в КБТУ.",
+      "github": "https://github.com/Konst-spec",
+      "heading": "Константин Болотнов",
+      "ids": [
+        "intro",
+        "projects",
+        "about",
+        "skills",
+        "education",
+        "interests",
+        "contact"
+      ],
+      "locale": "ru",
+      "title": "Константин Болотнов — студенческое портфолио"
+    },
+    "en": {
+      "alt": [
+        "Basis test list with a four-test count and three visible demo cards.",
+        "Basis title search with one matching test, Basis Demo · Web Basics.",
+        "Basis with Intermediate selected and one matching test, Basis Demo · Данные и SQL.",
+        "Bar chart of term deposit subscription rates by previous campaign outcome. The rates were about 13% for failure, 17% for other, 65% for success, and 9% for unknown."
+      ],
+      "charset": "UTF-8",
+      "copy": [
+        "About Me\nSchool\n\nI attended School No. 50 in Almaty and became interested in programming after completing an introductory Java course.\n\nKBTU\n\nI study Information Systems at KBTU.\n\nNow\n\nI’m developing Basis, an online testing website for my Fundamentals of Information Systems course.\n\nEducation\nKBTU · Information Systems\nOutside Class\nGym and chess\nNext Goal\nFind an internship and study machine learning in more depth.",
+        "Education and Coursework\n\nKBTU, Information Systems\n\nI attended School No. 50 in Almaty.\n\nProgramming and Web\nProgramming Principles I\nProgramming Principles II\nObject-Oriented Programming and Design\nWeb Development\nComputer Science and Systems\nAlgorithms and Data Structures\nComputer Architecture\nIT Infrastructure and Computer Networks\nInformation and Communication Technologies\nData\nDatabases\nData Storage and Analysis\nStatistics\nMathematics\nDiscrete Structures\nLinear Algebra for Engineers\nCalculus 1",
+        "Interests and Career Plans\nOutside Class\n\nI go to the gym and recently started learning chess.\n\nWhat’s Next\n\nI want to become an ML developer, study deep learning, and find an internship at a technology company.",
+        "Basis\n\nIn development\n\nBasis is an online testing website I’m developing for my Fundamentals of Information Systems course.\n\nI built the main pages and implemented registration, sign-in, search, and filtering.\n\nAll Tests\nSearch\nDifficulty Filter\nBasis\nThe unfiltered list reports four tests and displays examples from different difficulty levels.\nUniversity System\n\nIndependent coursework project\n\nI built this Java university system independently for my Object-Oriented Programming course.\n\nTerm Deposit Prediction\n\nTeam coursework project\n\nOur team used the UCI Bank Marketing dataset to predict whether a client would subscribe to a term deposit.\n\nI created visualizations to explore the data and implemented and evaluated the decision tree. I compared an unrestricted tree with one limited to a maximum depth of 15.\n\nOn the held-out test set, the depth-15 tree achieved an F1 score of 0.33 and recall of 0.24 for the positive class.\n\nTerm deposit subscription rates by previous campaign outcome. The rate was about 65% after a successful campaign and 9% when the previous outcome was unknown.\n\nData from Bank Marketing, UCI Machine Learning Repository (Moro, Rita, and Cortez, 2014, CC BY 4.0).",
+        "Contact\n\nOpen GitHub profile\n\nThis portfolio has no contact forms or analytics. The contact link opens GitHub, where GitHub’s privacy policy applies."
+      ],
+      "description": "Coursework projects and career goals of Konstantin Bolotnov, a KBTU Information Systems student.",
+      "github": "https://github.com/Konst-spec",
+      "heading": "Konstantin Bolotnov",
+      "ids": [
+        "intro",
+        "projects",
+        "about",
+        "skills",
+        "education",
+        "interests",
+        "contact"
+      ],
+      "locale": "en",
+      "title": "Konstantin Bolotnov — Student Portfolio"
+    }
+  },
+  "sectionLinks": [
+    [
+      320,
+      "kk",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      320,
+      "kk",
+      "projects",
+      "#projects",
+      true,
+      0
+    ],
+    [
+      320,
+      "kk",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      320,
+      "kk",
+      "skills",
+      "#skills",
+      true,
+      1
+    ],
+    [
+      320,
+      "kk",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      320,
+      "kk",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      320,
+      "kk",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      320,
+      "ru",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      320,
+      "ru",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      320,
+      "ru",
+      "about",
+      "#about",
+      true,
+      1
+    ],
+    [
+      320,
+      "ru",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      320,
+      "ru",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      320,
+      "ru",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      320,
+      "ru",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      320,
+      "en",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      320,
+      "en",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      320,
+      "en",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      320,
+      "en",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      320,
+      "en",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      320,
+      "en",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      320,
+      "en",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      390,
+      "kk",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "education",
+      "#education",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "projects",
+      "#projects",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "about",
+      "#about",
+      true,
+      1
+    ],
+    [
+      390,
+      "ru",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      390,
+      "ru",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "projects",
+      "#projects",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "about",
+      "#about",
+      true,
+      1
+    ],
+    [
+      390,
+      "en",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      390,
+      "en",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      768,
+      "kk",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      768,
+      "kk",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      768,
+      "kk",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      768,
+      "kk",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      768,
+      "kk",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      768,
+      "kk",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      768,
+      "kk",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      768,
+      "ru",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      768,
+      "ru",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      768,
+      "ru",
+      "about",
+      "#about",
+      true,
+      1
+    ],
+    [
+      768,
+      "ru",
+      "skills",
+      "#skills",
+      true,
+      1
+    ],
+    [
+      768,
+      "ru",
+      "education",
+      "#education",
+      true,
+      0
+    ],
+    [
+      768,
+      "ru",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      768,
+      "ru",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      768,
+      "en",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      768,
+      "en",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      768,
+      "en",
+      "about",
+      "#about",
+      true,
+      1
+    ],
+    [
+      768,
+      "en",
+      "skills",
+      "#skills",
+      true,
+      0
+    ],
+    [
+      768,
+      "en",
+      "education",
+      "#education",
+      true,
+      0
+    ],
+    [
+      768,
+      "en",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      768,
+      "en",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      1366,
+      "kk",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "skills",
+      "#skills",
+      true,
+      1
+    ],
+    [
+      1366,
+      "kk",
+      "education",
+      "#education",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      1366,
+      "ru",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "skills",
+      "#skills",
+      true,
+      1
+    ],
+    [
+      1366,
+      "ru",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      1366,
+      "ru",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "contact",
+      "#contact",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "intro",
+      "#intro",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "projects",
+      "#projects",
+      true,
+      1
+    ],
+    [
+      1366,
+      "en",
+      "about",
+      "#about",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "skills",
+      "#skills",
+      true,
+      1
+    ],
+    [
+      1366,
+      "en",
+      "education",
+      "#education",
+      true,
+      1
+    ],
+    [
+      1366,
+      "en",
+      "interests",
+      "#interests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "contact",
+      "#contact",
+      true,
+      0
+    ]
+  ],
+  "switchClicks": [
+    [
+      390,
+      "kk",
+      "ru",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/ru/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "kk",
+      "en",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/en/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "ru",
+      "kk",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/kk/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "ru",
+      "en",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/en/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "en",
+      "kk",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/kk/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "en",
+      "ru",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/ru/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/ru/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/ru/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/ru/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/ru/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/ru/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/ru/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/ru/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/en/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/en/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/en/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/en/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/en/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/en/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/en/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/kk/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/kk/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/kk/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/kk/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/kk/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/kk/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/kk/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/en/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/en/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/en/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/en/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/en/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/en/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/en/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/kk/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/kk/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/kk/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/kk/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/kk/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/kk/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/kk/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "intro",
+      {
+        "url": "http://127.0.0.1:8000/ru/#intro",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "projects",
+      {
+        "url": "http://127.0.0.1:8000/ru/#projects",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "about",
+      {
+        "url": "http://127.0.0.1:8000/ru/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "skills",
+      {
+        "url": "http://127.0.0.1:8000/ru/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "education",
+      {
+        "url": "http://127.0.0.1:8000/ru/#education",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "interests",
+      {
+        "url": "http://127.0.0.1:8000/ru/#interests",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      "contact",
+      {
+        "url": "http://127.0.0.1:8000/ru/#contact",
+        "clear": true,
+        "delta": 0
+      }
+    ]
+  ],
+  "switchScroll": [
+    [
+      390,
+      "kk",
+      "ru",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3832
+      },
+      {
+        "url": "http://127.0.0.1:8000/ru/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "kk",
+      "en",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3832
+      },
+      {
+        "url": "http://127.0.0.1:8000/en/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "ru",
+      "kk",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3754
+      },
+      {
+        "url": "http://127.0.0.1:8000/kk/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "ru",
+      "en",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3754
+      },
+      {
+        "url": "http://127.0.0.1:8000/en/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "en",
+      "kk",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3449
+      },
+      {
+        "url": "http://127.0.0.1:8000/kk/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      390,
+      "en",
+      "ru",
+      {
+        "hash": "#education",
+        "target": "skills",
+        "y": 3450
+      },
+      {
+        "url": "http://127.0.0.1:8000/ru/#skills",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2452
+      },
+      {
+        "url": "http://127.0.0.1:8000/ru/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "en",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2452
+      },
+      {
+        "url": "http://127.0.0.1:8000/en/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "kk",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2407
+      },
+      {
+        "url": "http://127.0.0.1:8000/kk/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2407
+      },
+      {
+        "url": "http://127.0.0.1:8000/en/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2406
+      },
+      {
+        "url": "http://127.0.0.1:8000/kk/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ],
+    [
+      1366,
+      "en",
+      "ru",
+      {
+        "hash": "#education",
+        "target": "about",
+        "y": 2407
+      },
+      {
+        "url": "http://127.0.0.1:8000/ru/#about",
+        "clear": true,
+        "delta": 0
+      }
+    ]
+  ],
+  "focus": [
+    [
+      320,
+      "kk",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/ru/#projects"
+    ],
+    [
+      320,
+      "ru",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/en/#projects"
+    ],
+    [
+      320,
+      "en",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/kk/#projects"
+    ],
+    [
+      1366,
+      "kk",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/ru/#projects"
+    ],
+    [
+      1366,
+      "ru",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/en/#projects"
+    ],
+    [
+      1366,
+      "en",
+      [
+        {
+          "href": "#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#projects",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#about",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#skills",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#education",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#interests",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "#contact",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/kk/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/ru/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": "/en/#intro",
+          "outline": "solid",
+          "tag": "A",
+          "type": "",
+          "visible": true
+        },
+        {
+          "href": null,
+          "outline": "solid",
+          "tag": "BUTTON",
+          "type": "theme-toggle",
+          "visible": true
+        }
+      ],
+      "http://127.0.0.1:8000/kk/#projects"
+    ]
+  ],
+  "github": [
+    [
+      "kk",
+      {
+        "href": "https://github.com/Konst-spec",
+        "outline": "solid",
+        "tag": "A",
+        "type": "contact-link",
+        "visible": true
+      },
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub",
+      ""
+    ],
+    [
+      "ru",
+      {
+        "href": "https://github.com/Konst-spec",
+        "outline": "solid",
+        "tag": "A",
+        "type": "contact-link",
+        "visible": true
+      },
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub",
+      ""
+    ],
+    [
+      "en",
+      {
+        "href": "https://github.com/Konst-spec",
+        "outline": "solid",
+        "tag": "A",
+        "type": "contact-link",
+        "visible": true
+      },
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub",
+      ""
+    ]
+  ],
+  "contrast": [
+    [
+      390,
+      "light",
+      "kk",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "Дағдылар"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Жеке оқу жобасы"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "Бұл портфолиода байланыс формалары мен аналитика құралдары қолданылмайды"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңг"
+          }
+        ]
+      }
+    ],
+    [
+      390,
+      "light",
+      "ru",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "Навыки"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Индивидуальный учебный проект"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "В этом портфолио нет контактных форм и инструментов аналитики. Ссылка дл"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "Без фильтров найдено четыре теста. В списке видны примеры разных уровней"
+          }
+        ]
+      }
+    ],
+    [
+      390,
+      "light",
+      "en",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Konstantin"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Bolotnov"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "Skills"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Independent coursework project"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "This portfolio has no contact forms or analytics. The contact link opens"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "The unfiltered list reports four tests and displays examples from differ"
+          }
+        ]
+      }
+    ],
+    [
+      390,
+      "dark",
+      "kk",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "Дағдылар"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Жеке оқу жобасы"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңг"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Топтық оқу жобасы"
+          }
+        ]
+      }
+    ],
+    [
+      390,
+      "dark",
+      "ru",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "Навыки"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Индивидуальный учебный проект"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Без фильтров найдено четыре теста. В списке видны примеры разных уровней"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Командный учебный проект"
+          }
+        ]
+      }
+    ],
+    [
+      390,
+      "dark",
+      "en",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Konstantin"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Bolotnov"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "Skills"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Independent coursework project"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "The unfiltered list reports four tests and displays examples from differ"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Team coursework project"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "light",
+      "kk",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "Университет жүйесі"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Жеке оқу жобасы"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "Бұл портфолиода байланыс формалары мен аналитика құралдары қолданылмайды"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңг"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "light",
+      "ru",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "Университетская система"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Индивидуальный учебный проект"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "В этом портфолио нет контактных форм и инструментов аналитики. Ссылка дл"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "Без фильтров найдено четыре теста. В списке видны примеры разных уровней"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "light",
+      "en",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Konstantin"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 13.143,
+            "text": "Bolotnov"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 15.726,
+            "text": "University System"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 6.747,
+            "text": "Independent coursework project"
+          },
+          {
+            "className": "privacy",
+            "large": false,
+            "pass": true,
+            "ratio": 7.113,
+            "text": "This portfolio has no contact forms or analytics. The contact link opens"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 7.37,
+            "text": "The unfiltered list reports four tests and displays examples from differ"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "dark",
+      "kk",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "Университет жүйесі"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Жеке оқу жобасы"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңг"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Топтық оқу жобасы"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "dark",
+      "ru",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Константин"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Болотнов"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "Университетская система"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Индивидуальный учебный проект"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Без фильтров найдено четыре теста. В списке видны примеры разных уровней"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Командный учебный проект"
+          }
+        ]
+      }
+    ],
+    [
+      1366,
+      "dark",
+      "en",
+      {
+        "all": 106,
+        "failed": [],
+        "large": [
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Konstantin"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 11.267,
+            "text": "Bolotnov"
+          },
+          {
+            "className": "",
+            "large": true,
+            "pass": true,
+            "ratio": 12.183,
+            "text": "University System"
+          }
+        ],
+        "normal": [
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 7.954,
+            "text": "Independent coursework project"
+          },
+          {
+            "className": "",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "The unfiltered list reports four tests and displays examples from differ"
+          },
+          {
+            "className": "project-status",
+            "large": false,
+            "pass": true,
+            "ratio": 8.739,
+            "text": "Team coursework project"
+          }
+        ]
+      }
+    ]
+  ],
+  "gallery": [
+    [
+      390,
+      "kk",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      }
+    ],
+    [
+      390,
+      "ru",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 191,
+        "y": 1181
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 186,
+        "y": 1186
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 185,
+        "y": 1187
+      }
+    ],
+    [
+      390,
+      "en",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 186,
+        "y": 1119
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 184,
+        "y": 1121
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 184,
+        "y": 1121
+      }
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "en",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ]
+  ],
+  "smooth": [
+    [
+      390,
+      "kk",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.765625,
+        "hash": "#projects",
+        "top": 133.140625,
+        "y": 945
+      }
+    ],
+    [
+      390,
+      "ru",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.109375,
+        "hash": "#projects",
+        "top": 132.484375,
+        "y": 906
+      }
+    ],
+    [
+      390,
+      "en",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.296875,
+        "hash": "#projects",
+        "top": 132.671875,
+        "y": 864
+      }
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.6719000000000506,
+        "hash": "#projects",
+        "top": 72.125,
+        "y": 792
+      }
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.6719000000000506,
+        "hash": "#projects",
+        "top": 72.125,
+        "y": 792
+      }
+    ],
+    [
+      1366,
+      "en",
+      {
+        "hash": "",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "hash": "#projects",
+        "target": "intro",
+        "y": 0
+      },
+      {
+        "clear": true,
+        "delta": 0.6719000000000506,
+        "hash": "#projects",
+        "top": 72.125,
+        "y": 792
+      }
+    ]
+  ],
+  "projectLinks": [
+    [
+      390,
+      "kk",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "university-system",
+      "#university-system",
+      true,
+      0
+    ],
+    [
+      390,
+      "kk",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "university-system",
+      "#university-system",
+      true,
+      0
+    ],
+    [
+      390,
+      "ru",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      0
+    ],
+    [
+      390,
+      "en",
+      "university-system",
+      "#university-system",
+      true,
+      1
+    ],
+    [
+      390,
+      "en",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      1
+    ],
+    [
+      1366,
+      "kk",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "university-system",
+      "#university-system",
+      true,
+      0
+    ],
+    [
+      1366,
+      "kk",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      1
+    ],
+    [
+      1366,
+      "ru",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "university-system",
+      "#university-system",
+      true,
+      0
+    ],
+    [
+      1366,
+      "ru",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      1
+    ],
+    [
+      1366,
+      "en",
+      "basis-all-tests",
+      "#basis-all-tests",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "basis-search",
+      "#basis-search",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "basis-difficulty",
+      "#basis-difficulty",
+      true,
+      2
+    ],
+    [
+      1366,
+      "en",
+      "university-system",
+      "#university-system",
+      true,
+      0
+    ],
+    [
+      1366,
+      "en",
+      "term-deposit-prediction",
+      "#term-deposit-prediction",
+      true,
+      1
+    ]
+  ],
+  "themes": [
+    [
+      "light",
+      [
+        "light",
+        "false"
+      ],
+      [
+        [
+          "kk",
+          "light",
+          "false"
+        ],
+        [
+          "ru",
+          "light",
+          "false"
+        ],
+        [
+          "en",
+          "light",
+          "false"
+        ],
+        [
+          "en",
+          "light",
+          "false"
+        ]
+      ]
+    ],
+    [
+      "dark",
+      [
+        "dark",
+        "true"
+      ],
+      [
+        [
+          "kk",
+          "dark",
+          "true"
+        ],
+        [
+          "ru",
+          "dark",
+          "true"
+        ],
+        [
+          "en",
+          "dark",
+          "true"
+        ],
+        [
+          "en",
+          "dark",
+          "true"
+        ]
+      ]
+    ]
+  ],
+  "gallerySettled": [
+    [
+      390,
+      "kk",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 465,
+        "y": 946
+      }
+    ],
+    [
+      390,
+      "ru",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 185,
+        "y": 1187
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 185,
+        "y": 1187
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 185,
+        "y": 1187
+      }
+    ],
+    [
+      390,
+      "en",
+      {
+        "current": "basis-all-tests",
+        "h": 243,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 184,
+        "y": 1121
+      },
+      {
+        "current": "basis-search",
+        "h": 243,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 184,
+        "y": 1121
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 243,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 184,
+        "y": 1121
+      }
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "en",
+      {
+        "current": "basis-all-tests",
+        "h": 367,
+        "hash": "#basis-all-tests",
+        "imgs": [
+          [
+            "basis-view-all",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-search",
+        "h": 367,
+        "hash": "#basis-search",
+        "imgs": [
+          [
+            "basis-view-search",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      },
+      {
+        "current": "basis-difficulty",
+        "h": 367,
+        "hash": "#basis-difficulty",
+        "imgs": [
+          [
+            "basis-view-difficulty",
+            742
+          ]
+        ],
+        "top": 403,
+        "y": 793
+      }
+    ]
+  ],
+  "smoothIntermediate": [
+    [
+      390,
+      "kk",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        11,
+        17,
+        24,
+        34,
+        46,
+        60,
+        78,
+        101,
+        128,
+        163,
+        204
+      ],
+      945
+    ],
+    [
+      390,
+      "ru",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        11,
+        17,
+        25,
+        34,
+        46,
+        61,
+        79,
+        102,
+        131,
+        167,
+        210
+      ],
+      906
+    ],
+    [
+      390,
+      "en",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        11,
+        17,
+        25,
+        35,
+        47,
+        62,
+        81,
+        105,
+        135,
+        172,
+        217
+      ],
+      864
+    ],
+    [
+      1366,
+      "kk",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        12,
+        18,
+        25,
+        35,
+        48,
+        64,
+        85,
+        110,
+        143,
+        183,
+        280
+      ],
+      792
+    ],
+    [
+      1366,
+      "ru",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        11,
+        17,
+        25,
+        35,
+        48,
+        64,
+        84,
+        110,
+        143,
+        183,
+        229
+      ],
+      792
+    ],
+    [
+      1366,
+      "en",
+      0,
+      [
+        0,
+        2,
+        4,
+        7,
+        11,
+        17,
+        25,
+        35,
+        48,
+        64,
+        110,
+        142,
+        182,
+        229,
+        279
+      ],
+      792
+    ]
+  ],
+  "errors": [
+    [
+      "unknownLanguage",
+      "http://127.0.0.1:8000/zz/",
+      {
+        "links": [],
+        "title": "Error response"
+      }
+    ],
+    [
+      "invalidFragment",
+      "kk",
+      {
+        "hash": "#does-not-exist",
+        "target": "intro",
+        "y": 0
+      },
+      true
+    ],
+    [
+      "invalidFragment",
+      "ru",
+      {
+        "hash": "#does-not-exist",
+        "target": "intro",
+        "y": 0
+      },
+      true
+    ],
+    [
+      "invalidFragment",
+      "en",
+      {
+        "hash": "#does-not-exist",
+        "target": "intro",
+        "y": 0
+      },
+      true
+    ]
+  ],
+  "secondary": {
+    "edge": "Error: Browser is not available: edge",
+    "chrome": "Error: Browser is not available: chrome"
+  }
+}

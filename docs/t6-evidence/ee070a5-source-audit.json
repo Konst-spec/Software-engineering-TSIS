@@ -1,0 +1,152 @@
+{
+  "build_export": "ee070a5",
+  "locales": {
+    "en": {
+      "checks": [
+        "Konstantin Bolotnov",
+        "Information Systems",
+        "introductory Java course",
+        "School No. 50 in Almaty",
+        "Object-Oriented Programming and Design",
+        "Algorithms and Data Structures",
+        "Data Storage and Analysis",
+        "gym",
+        "chess",
+        "ML developer",
+        "deep learning",
+        "internship",
+        "In development",
+        "main pages",
+        "registration",
+        "sign-in",
+        "search",
+        "filtering",
+        "independently",
+        "0.33",
+        "0.24"
+      ],
+      "linked_assets": [
+        "/assets/hero-portrait.jpg",
+        "/assets/hero-portrait-yellow.jpg",
+        "/assets/basis-all-tests.jpg",
+        "/assets/basis-search.jpg",
+        "/assets/basis-difficulty.jpg",
+        "/assets/term-deposit-campaign-outcome.png",
+        "/assets/about-portrait.jpg",
+        "/assets/theme.js",
+        "/assets/navigation.js"
+      ],
+      "malformed_and_missing_contact": "both rejected"
+    },
+    "ru": {
+      "checks": [
+        "Константин Болотнов",
+        "Информационные системы",
+        "вводного курса по Java",
+        "школе № 50 в Алматы",
+        "Объектно-ориентированное программирование и проектирование",
+        "Алгоритмы и структуры данных",
+        "Хранение и анализ данных",
+        "спортзал",
+        "шахматы",
+        "разработчиком",
+        "глубокое обучение",
+        "стажировку",
+        "В разработке",
+        "основные страницы",
+        "регистрацию",
+        "вход",
+        "поиск",
+        "фильтрацию",
+        "самостоятельно",
+        "0,33",
+        "0,24"
+      ],
+      "linked_assets": [
+        "/assets/hero-portrait.jpg",
+        "/assets/hero-portrait-yellow.jpg",
+        "/assets/basis-all-tests.jpg",
+        "/assets/basis-search.jpg",
+        "/assets/basis-difficulty.jpg",
+        "/assets/term-deposit-campaign-outcome.png",
+        "/assets/about-portrait.jpg",
+        "/assets/theme.js",
+        "/assets/navigation.js"
+      ],
+      "malformed_and_missing_contact": "both rejected"
+    },
+    "kk": {
+      "checks": [
+        "Константин Болотнов",
+        "Ақпараттық жүйелер",
+        "Java бойынша кіріспе курсын",
+        "Алматы қаласындағы № 50 мектепте",
+        "Объектіге бағытталған бағдарламалау және жобалау",
+        "Алгоритмдер және деректер құрылымдары",
+        "Деректерді сақтау және талдау",
+        "Спортзал",
+        "шахмат",
+        "әзірлеуші болғым",
+        "Терең оқытуды",
+        "тағылымдамадан",
+        "Әзірленуде",
+        "негізгі беттерін",
+        "тіркелу",
+        "жүйеге кіру",
+        "іздеу",
+        "сүзгілеу",
+        "өз бетімше",
+        "0,33",
+        "0,24"
+      ],
+      "linked_assets": [
+        "/assets/hero-portrait.jpg",
+        "/assets/hero-portrait-yellow.jpg",
+        "/assets/basis-all-tests.jpg",
+        "/assets/basis-search.jpg",
+        "/assets/basis-difficulty.jpg",
+        "/assets/term-deposit-campaign-outcome.png",
+        "/assets/about-portrait.jpg",
+        "/assets/theme.js",
+        "/assets/navigation.js"
+      ],
+      "malformed_and_missing_contact": "both rejected"
+    }
+  },
+  "images": {
+    "about-portrait.jpg": {
+      "bytes": 30401,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "basis-all-tests.jpg": {
+      "bytes": 30847,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "basis-difficulty.jpg": {
+      "bytes": 20702,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "basis-search.jpg": {
+      "bytes": 14645,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "hero-cutout-mask.png": {
+      "bytes": 10123,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "hero-portrait-yellow.jpg": {
+      "bytes": 186042,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "hero-portrait.jpg": {
+      "bytes": 213328,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    },
+    "term-deposit-campaign-outcome.png": {
+      "bytes": 55627,
+      "metadata_scan": "no EXIF, XMP, IPTC or PNG text metadata signatures"
+    }
+  },
+  "app_file_bytes": 645081,
+  "runtimeNetworkReview": "HTML loads only same-origin CSS, JS, images and font. Theme uses only localStorage. No fetch, XHR, beacons, forms or analytics found."
+}

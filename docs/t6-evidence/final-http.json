@@ -1,0 +1,114 @@
+{
+  "build": "a52a4e774c2dff3e2fd98d939738f142d182abd5",
+  "command": "python preview.py",
+  "responses": [
+    {
+      "route": "/",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 544
+    },
+    {
+      "route": "/kk/",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 17884
+    },
+    {
+      "route": "/ru/",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 17626
+    },
+    {
+      "route": "/en/",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 14040
+    },
+    {
+      "route": "/assets/about-portrait.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 30401
+    },
+    {
+      "route": "/assets/basis-all-tests.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 30847
+    },
+    {
+      "route": "/assets/basis-difficulty.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 20702
+    },
+    {
+      "route": "/assets/basis-search.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 14645
+    },
+    {
+      "route": "/assets/hero-cutout-mask.png",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 10123
+    },
+    {
+      "route": "/assets/hero-portrait-yellow.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 186042
+    },
+    {
+      "route": "/assets/hero-portrait.jpg",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 213328
+    },
+    {
+      "route": "/assets/navigation.js",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 7093
+    },
+    {
+      "route": "/assets/pixelify-sans-bold.woff2",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 7904
+    },
+    {
+      "route": "/assets/styles.css",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 18964
+    },
+    {
+      "route": "/assets/term-deposit-campaign-outcome.png",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 55627
+    },
+    {
+      "route": "/assets/theme.js",
+      "status": 200,
+      "matches_commit": true,
+      "bytes": 1092
+    },
+    {
+      "route": "/zz/",
+      "status": 404,
+      "matches_commit": true,
+      "bytes": 643
+    },
+    {
+      "route": "/ru/removed-page",
+      "status": 404,
+      "matches_commit": true,
+      "bytes": 643
+    }
+  ]
+}

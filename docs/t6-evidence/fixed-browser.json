@@ -1,0 +1,1117 @@
+{
+  "build": "ffdc4e7670721fa52d3ec10dbbc96487476babdc",
+  "browser": "Chromium 158.0.0.0 (ChatGPT in-app browser, Windows)",
+  "recovery": [
+    [
+      "kk",
+      "http://127.0.0.1:8000/kk/",
+      "kk"
+    ],
+    [
+      "ru",
+      "http://127.0.0.1:8000/ru/",
+      "ru"
+    ],
+    [
+      "en",
+      "http://127.0.0.1:8000/en/",
+      "en"
+    ]
+  ],
+  "missing": [
+    [
+      "kk",
+      [
+        true,
+        false,
+        "Бұл скриншот қолжетімсіз.",
+        98
+      ],
+      [
+        false,
+        true,
+        742
+      ],
+      [
+        true,
+        true,
+        true,
+        480
+      ]
+    ],
+    [
+      "ru",
+      [
+        true,
+        false,
+        "Этот скриншот недоступен.",
+        78
+      ],
+      [
+        false,
+        true,
+        742
+      ],
+      [
+        true,
+        true,
+        true,
+        502
+      ]
+    ],
+    [
+      "en",
+      [
+        true,
+        false,
+        "This screenshot is unavailable.",
+        84
+      ],
+      [
+        false,
+        true,
+        742
+      ],
+      [
+        true,
+        true,
+        true,
+        444
+      ]
+    ]
+  ],
+  "invalid": [
+    [
+      "kk",
+      [
+        0,
+        "/kk/#intro"
+      ]
+    ],
+    [
+      "ru",
+      [
+        0,
+        "/kk/#intro"
+      ]
+    ],
+    [
+      "en",
+      [
+        0,
+        "/kk/#intro"
+      ]
+    ]
+  ],
+  "nojs": [
+    [
+      "kk",
+      [
+        null,
+        "visible",
+        742
+      ],
+      "http://127.0.0.1:8061/ru/"
+    ],
+    [
+      "ru",
+      [
+        null,
+        "visible",
+        742
+      ],
+      "http://127.0.0.1:8061/en/"
+    ],
+    [
+      "en",
+      [
+        null,
+        "visible",
+        742
+      ],
+      "http://127.0.0.1:8061/kk/"
+    ]
+  ],
+  "spacing": [
+    [
+      "kk",
+      [
+        "21px",
+        "auto"
+      ],
+      {
+        "delta": 0.23462500000005093,
+        "gap": 16,
+        "hash": "#projects",
+        "y": 946
+      }
+    ],
+    [
+      "ru",
+      [
+        "21px",
+        "auto"
+      ],
+      {
+        "delta": 0.10912499999994908,
+        "gap": 16,
+        "hash": "#projects",
+        "y": 906
+      }
+    ],
+    [
+      "en",
+      [
+        "21px",
+        "auto"
+      ],
+      {
+        "delta": 0.29662499999994907,
+        "gap": 16,
+        "hash": "#projects",
+        "y": 864
+      }
+    ]
+  ],
+  "layout": [
+    [
+      320,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      320,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      320,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      768,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      768,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      768,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      1150,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1150,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1150,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "en",
+      {
+        "caps": 4,
+        "elems": 11,
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ]
+  ],
+  "regression": [
+    [
+      390,
+      "kk",
+      "light",
+      {
+        "current": "basis-all-tests",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1227
+      },
+      {
+        "current": "basis-search",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1227
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1227
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ],
+    [
+      390,
+      "ru",
+      "light",
+      {
+        "current": "basis-all-tests",
+        "height": 243,
+        "notice": false,
+        "top": 185,
+        "visible": [
+          742
+        ],
+        "y": 1187
+      },
+      {
+        "current": "basis-search",
+        "height": 243,
+        "notice": false,
+        "top": 185,
+        "visible": [
+          742
+        ],
+        "y": 1187
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 243,
+        "notice": false,
+        "top": 185,
+        "visible": [
+          742
+        ],
+        "y": 1187
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ],
+    [
+      390,
+      "en",
+      "light",
+      {
+        "current": "basis-all-tests",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1121
+      },
+      {
+        "current": "basis-search",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1121
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 243,
+        "notice": false,
+        "top": 184,
+        "visible": [
+          742
+        ],
+        "y": 1121
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ],
+    [
+      1366,
+      "kk",
+      "dark",
+      {
+        "current": "basis-all-tests",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-search",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ],
+    [
+      1366,
+      "ru",
+      "dark",
+      {
+        "current": "basis-all-tests",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-search",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ],
+    [
+      1366,
+      "en",
+      "dark",
+      {
+        "current": "basis-all-tests",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-search",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      {
+        "current": "basis-difficulty",
+        "height": 367,
+        "notice": false,
+        "top": 71,
+        "visible": [
+          742
+        ],
+        "y": 1125
+      },
+      [
+        "basis-difficulty",
+        true,
+        "solid"
+      ]
+    ]
+  ],
+  "switches": [
+    [
+      390,
+      "kk",
+      "ru",
+      "http://127.0.0.1:8000/ru/#term-deposit-prediction",
+      "light",
+      {
+        "delta": 0.40625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1831
+      }
+    ],
+    [
+      390,
+      "ru",
+      "en",
+      "http://127.0.0.1:8000/en/#term-deposit-prediction",
+      "light",
+      {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      }
+    ],
+    [
+      390,
+      "en",
+      "kk",
+      "http://127.0.0.1:8000/kk/#term-deposit-prediction",
+      "light",
+      {
+        "delta": 0.265625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1846
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "http://127.0.0.1:8000/ru/#term-deposit-prediction",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "http://127.0.0.1:8000/en/#projects",
+      "dark",
+      {
+        "delta": 811.51565,
+        "gap": 828,
+        "hash": "#projects",
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "http://127.0.0.1:8000/kk/#term-deposit-prediction",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ]
+  ],
+  "links": [
+    [
+      390,
+      "kk",
+      {
+        "delta": 0.265625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1846
+      },
+      864
+    ],
+    [
+      390,
+      "ru",
+      {
+        "delta": 0.40625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1831
+      },
+      864
+    ],
+    [
+      390,
+      "en",
+      {
+        "delta": 0.8125,
+        "gap": 17,
+        "hash": "#term-deposit-prediction",
+        "y": 1688
+      },
+      864
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "delta": 0.5156500000000506,
+        "gap": 17,
+        "hash": "#term-deposit-prediction",
+        "y": 1604
+      },
+      864
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "delta": 240.51565000000005,
+        "gap": 257,
+        "hash": "#term-deposit-prediction",
+        "y": 1364
+      },
+      864
+    ],
+    [
+      1366,
+      "en",
+      {
+        "delta": 0.5156500000000506,
+        "gap": 17,
+        "hash": "#term-deposit-prediction",
+        "y": 1604
+      },
+      864
+    ]
+  ],
+  "github": [
+    [
+      "kk",
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub"
+    ],
+    [
+      "ru",
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub"
+    ],
+    [
+      "en",
+      "https://github.com/Konst-spec",
+      "Konst-spec (Bolotnov Konstantin) · GitHub"
+    ]
+  ],
+  "caseRetries": [
+    [
+      0,
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      [
+        "/en/#term-deposit-prediction",
+        "#term-deposit-prediction",
+        "term-deposit-prediction"
+      ],
+      "http://127.0.0.1:8000/en/#term-deposit-prediction"
+    ],
+    [
+      1,
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      [
+        "/en/#term-deposit-prediction",
+        "#term-deposit-prediction",
+        "term-deposit-prediction"
+      ],
+      "http://127.0.0.1:8000/en/#term-deposit-prediction"
+    ],
+    [
+      2,
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      [
+        "/en/#term-deposit-prediction",
+        "#term-deposit-prediction",
+        "term-deposit-prediction"
+      ],
+      "http://127.0.0.1:8000/en/#term-deposit-prediction"
+    ],
+    [
+      3,
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      [
+        "/en/#term-deposit-prediction",
+        "#term-deposit-prediction",
+        "term-deposit-prediction"
+      ],
+      "http://127.0.0.1:8000/en/#term-deposit-prediction"
+    ],
+    [
+      4,
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      [
+        "/en/#term-deposit-prediction",
+        "#term-deposit-prediction",
+        "term-deposit-prediction"
+      ],
+      "http://127.0.0.1:8000/en/#term-deposit-prediction"
+    ]
+  ],
+  "settledLinks": [
+    [
+      390,
+      "kk",
+      "ru",
+      {
+        "delta": 0.734375,
+        "gap": 15,
+        "hash": "#term-deposit-prediction",
+        "y": 1847
+      },
+      "/ru/#term-deposit-prediction",
+      "http://127.0.0.1:8000/ru/#term-deposit-prediction",
+      {
+        "delta": 0.40625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1831
+      }
+    ],
+    [
+      390,
+      "ru",
+      "en",
+      {
+        "delta": 0.59375,
+        "gap": 15,
+        "hash": "#term-deposit-prediction",
+        "y": 1832
+      },
+      "/en/#term-deposit-prediction",
+      "http://127.0.0.1:8000/en/#term-deposit-prediction",
+      {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      }
+    ],
+    [
+      390,
+      "en",
+      "kk",
+      {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      },
+      "/kk/#term-deposit-prediction",
+      "http://127.0.0.1:8000/kk/#term-deposit-prediction",
+      {
+        "delta": 0.265625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1846
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/ru/#term-deposit-prediction",
+      "http://127.0.0.1:8000/ru/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      {
+        "delta": 120.51565000000004,
+        "gap": 137,
+        "hash": "#term-deposit-prediction",
+        "y": 1484
+      },
+      "/en/#projects",
+      "http://127.0.0.1:8000/en/#projects",
+      {
+        "delta": 811.51565,
+        "gap": 828,
+        "hash": "#projects",
+        "y": 793
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/kk/#term-deposit-prediction",
+      "http://127.0.0.1:8000/kk/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ]
+  ],
+  "scrollSwitches": [
+    [
+      390,
+      "kk",
+      [
+        "#education",
+        "/ru/#skills"
+      ],
+      "http://127.0.0.1:8000/ru/#skills"
+    ],
+    [
+      390,
+      "ru",
+      [
+        "#education",
+        "/en/#skills"
+      ],
+      "http://127.0.0.1:8000/en/#skills"
+    ],
+    [
+      390,
+      "en",
+      [
+        "#education",
+        "/kk/#skills"
+      ],
+      "http://127.0.0.1:8000/kk/#skills"
+    ],
+    [
+      1366,
+      "kk",
+      [
+        "#education",
+        "/ru/#about"
+      ],
+      "http://127.0.0.1:8000/ru/#about"
+    ],
+    [
+      1366,
+      "ru",
+      [
+        "#education",
+        "/en/#about"
+      ],
+      "http://127.0.0.1:8000/en/#about"
+    ],
+    [
+      1366,
+      "en",
+      [
+        "#education",
+        "/kk/#about"
+      ],
+      "http://127.0.0.1:8000/kk/#about"
+    ]
+  ],
+  "darkReload": [
+    "dark",
+    "true"
+  ]
+}

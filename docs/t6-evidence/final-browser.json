@@ -1,0 +1,758 @@
+{
+  "build": "a52a4e774c2dff3e2fd98d939738f142d182abd5",
+  "browser": "ChatGPT in-app browser, Chromium UA 158.0.0.0, Windows",
+  "cases": [
+    [
+      390,
+      "kk",
+      "ru",
+      "light",
+      {
+        "delta": 0.734375,
+        "gap": 15,
+        "hash": "#term-deposit-prediction",
+        "y": 1847
+      },
+      "/ru/#term-deposit-prediction",
+      "http://127.0.0.1:8070/ru/#term-deposit-prediction",
+      {
+        "delta": 0.40625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1831
+      }
+    ],
+    [
+      390,
+      "ru",
+      "en",
+      "light",
+      {
+        "delta": 0.59375,
+        "gap": 15,
+        "hash": "#term-deposit-prediction",
+        "y": 1832
+      },
+      "/en/#term-deposit-prediction",
+      "http://127.0.0.1:8070/en/#term-deposit-prediction",
+      {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      }
+    ],
+    [
+      390,
+      "en",
+      "kk",
+      "light",
+      {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      },
+      "/kk/#term-deposit-prediction",
+      "http://127.0.0.1:8070/kk/#term-deposit-prediction",
+      {
+        "delta": 0.265625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1846
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/ru/#term-deposit-prediction",
+      "http://127.0.0.1:8070/ru/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/en/#term-deposit-prediction",
+      "http://127.0.0.1:8070/en/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/kk/#term-deposit-prediction",
+      "http://127.0.0.1:8070/kk/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "kk",
+      "ru",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/ru/#term-deposit-prediction",
+      "http://127.0.0.1:8070/ru/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "ru",
+      "en",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/en/#term-deposit-prediction",
+      "http://127.0.0.1:8070/en/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ],
+    [
+      1366,
+      "en",
+      "kk",
+      "dark",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "/kk/#term-deposit-prediction",
+      "http://127.0.0.1:8070/kk/#term-deposit-prediction",
+      {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      }
+    ]
+  ],
+  "gallery": [
+    [
+      390,
+      "kk",
+      "light",
+      [
+        1227,
+        184,
+        243,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1227,
+        184,
+        243,
+        "basis-search",
+        1
+      ],
+      [
+        1227,
+        184,
+        243,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      390,
+      "ru",
+      "light",
+      [
+        1187,
+        185,
+        243,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1187,
+        185,
+        243,
+        "basis-search",
+        1
+      ],
+      [
+        1187,
+        185,
+        243,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      390,
+      "en",
+      "light",
+      [
+        1121,
+        184,
+        243,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1121,
+        184,
+        243,
+        "basis-search",
+        1
+      ],
+      [
+        1121,
+        184,
+        243,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "kk",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "ru",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "en",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "kk",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "ru",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ],
+    [
+      1366,
+      "en",
+      "dark",
+      [
+        1125,
+        71,
+        367,
+        "basis-all-tests",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-search",
+        1
+      ],
+      [
+        1125,
+        71,
+        367,
+        "basis-difficulty",
+        1
+      ]
+    ]
+  ],
+  "faults": [
+    [
+      "kk",
+      true,
+      true
+    ],
+    [
+      "ru",
+      true,
+      true
+    ],
+    [
+      "en",
+      true,
+      true
+    ]
+  ],
+  "layout": [
+    [
+      320,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      320,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      320,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      390,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10,
+          40
+        ]
+      }
+    ],
+    [
+      768,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      768,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      768,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          10
+        ]
+      }
+    ],
+    [
+      1150,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1150,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1150,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1200,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1250,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "kk",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "kk",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "ru",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "ru",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ],
+    [
+      1366,
+      "en",
+      {
+        "all": true,
+        "cards": 3,
+        "charset": "UTF-8",
+        "lang": "en",
+        "overflow": 0,
+        "rows": [
+          13
+        ]
+      }
+    ]
+  ],
+  "noJsCase": [
+    [
+      "kk",
+      "http://127.0.0.1:8071/kk/#term-deposit-prediction",
+      null
+    ],
+    [
+      "ru",
+      "http://127.0.0.1:8071/ru/#term-deposit-prediction",
+      null
+    ],
+    [
+      "en",
+      "http://127.0.0.1:8071/en/#term-deposit-prediction",
+      null
+    ]
+  ]
+}

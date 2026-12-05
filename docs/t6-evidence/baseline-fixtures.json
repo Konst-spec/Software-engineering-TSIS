@@ -1,0 +1,69 @@
+{
+  "basis": [
+    true,
+    0,
+    "visible",
+    242.71875
+  ],
+  "chart": [
+    true,
+    0,
+    "visible"
+  ],
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36",
+  "scriptFree": [
+    [
+      "kk",
+      [
+        "kk",
+        null,
+        "visible"
+      ],
+      "http://127.0.0.1:8051/ru/"
+    ],
+    [
+      "ru",
+      [
+        "ru",
+        null,
+        "visible"
+      ],
+      "http://127.0.0.1:8051/en/"
+    ],
+    [
+      "en",
+      [
+        "en",
+        null,
+        "visible"
+      ],
+      "http://127.0.0.1:8051/kk/"
+    ]
+  ],
+  "spacing": [
+    [
+      "kk",
+      "10.4px",
+      [
+        "21px",
+        "auto"
+      ]
+    ],
+    [
+      "ru",
+      "10.4px",
+      [
+        "21px",
+        "auto"
+      ]
+    ],
+    [
+      "en",
+      "10.4px",
+      [
+        "21px",
+        "auto"
+      ]
+    ]
+  ]
+}

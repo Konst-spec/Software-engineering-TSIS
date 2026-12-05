@@ -1,0 +1,1254 @@
+{
+  "commit": "2ae2229d31bb60dfb418fd50a159462f8ad25b7c",
+  "browser": "ChatGPT in-app browser on Windows",
+  "rapid": [
+    {
+      "w": 390,
+      "from": "kk",
+      "to": "ru",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 5268,
+        "gap": 5433,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 165,
+        "hash": "#interests",
+        "y": 5143
+      },
+      "url": "http://127.0.0.1:8090/ru/#interests",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "kk",
+      "to": "ru",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1891.734375,
+        "gap": -1876,
+        "hash": "#term-deposit-prediction",
+        "y": 3738
+      },
+      "after": {
+        "delta": 0.40625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1831
+      },
+      "url": "http://127.0.0.1:8090/ru/#term-deposit-prediction",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "ru",
+      "to": "en",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 5143,
+        "gap": 5308,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 239,
+        "hash": "#interests",
+        "y": 4712
+      },
+      "url": "http://127.0.0.1:8090/en/#interests",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "ru",
+      "to": "en",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1865.59375,
+        "gap": -1850,
+        "hash": "#term-deposit-prediction",
+        "y": 3697
+      },
+      "after": {
+        "delta": 0.1875,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1689
+      },
+      "url": "http://127.0.0.1:8090/en/#term-deposit-prediction",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "en",
+      "to": "kk",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 4712,
+        "gap": 4951,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 165,
+        "hash": "#interests",
+        "y": 5268
+      },
+      "url": "http://127.0.0.1:8090/kk/#interests",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "en",
+      "to": "kk",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1745.1875,
+        "gap": -1729,
+        "hash": "#term-deposit-prediction",
+        "y": 3434
+      },
+      "after": {
+        "delta": 0.265625,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1846
+      },
+      "url": "http://127.0.0.1:8090/kk/#term-deposit-prediction",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "kk",
+      "to": "ru",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 3393,
+        "gap": 3734,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 363,
+        "hash": "#interests",
+        "y": 3303
+      },
+      "url": "http://127.0.0.1:8090/ru/#interests",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "kk",
+      "to": "ru",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1121.79685,
+        "gap": -1106,
+        "hash": "#term-deposit-prediction",
+        "y": 2748
+      },
+      "after": {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "url": "http://127.0.0.1:8090/ru/#term-deposit-prediction",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "ru",
+      "to": "en",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 3303,
+        "gap": 3666,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 388,
+        "hash": "#interests",
+        "y": 3254
+      },
+      "url": "http://127.0.0.1:8090/en/#interests",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "ru",
+      "to": "en",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1076.48435,
+        "gap": -1060,
+        "hash": "#term-deposit-prediction",
+        "y": 2681
+      },
+      "after": {
+        "delta": 0.48434999999994943,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1605
+      },
+      "url": "http://127.0.0.1:8090/en/#term-deposit-prediction",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "en",
+      "to": "kk",
+      "id": "interests",
+      "beforeSwitch": {
+        "delta": 3254,
+        "gap": 3642,
+        "hash": "#interests",
+        "y": 0
+      },
+      "after": {
+        "delta": 0,
+        "gap": 341,
+        "hash": "#interests",
+        "y": 3393
+      },
+      "url": "http://127.0.0.1:8090/kk/#interests",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "en",
+      "to": "kk",
+      "id": "term-deposit-prediction",
+      "beforeSwitch": {
+        "delta": 1076.48435,
+        "gap": -1060,
+        "hash": "#term-deposit-prediction",
+        "y": 2681
+      },
+      "after": {
+        "delta": 0.20315000000005057,
+        "gap": 16,
+        "hash": "#term-deposit-prediction",
+        "y": 1626
+      },
+      "url": "http://127.0.0.1:8090/kk/#term-deposit-prediction",
+      "pass": true
+    }
+  ],
+  "manual": [
+    {
+      "w": 390,
+      "from": "kk",
+      "to": "ru",
+      "before": {
+        "hash": "#education",
+        "id": "skills",
+        "y": 3832
+      },
+      "url": "http://127.0.0.1:8090/ru/#skills",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "ru",
+      "to": "en",
+      "before": {
+        "hash": "#education",
+        "id": "skills",
+        "y": 3753
+      },
+      "url": "http://127.0.0.1:8090/en/#skills",
+      "pass": true
+    },
+    {
+      "w": 390,
+      "from": "en",
+      "to": "kk",
+      "before": {
+        "hash": "#education",
+        "id": "skills",
+        "y": 3449
+      },
+      "url": "http://127.0.0.1:8090/kk/#skills",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "kk",
+      "to": "ru",
+      "before": {
+        "hash": "#education",
+        "id": "about",
+        "y": 2474
+      },
+      "url": "http://127.0.0.1:8090/ru/#about",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "ru",
+      "to": "en",
+      "before": {
+        "hash": "#education",
+        "id": "about",
+        "y": 2406
+      },
+      "url": "http://127.0.0.1:8090/en/#about",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "en",
+      "to": "kk",
+      "before": {
+        "hash": "#education",
+        "id": "about",
+        "y": 2406
+      },
+      "url": "http://127.0.0.1:8090/kk/#about",
+      "pass": true
+    }
+  ],
+  "noScript": [
+    {
+      "locale": "kk",
+      "width": 390,
+      "buttonLabel": "Барлық тесттер",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Барлық тесттер. Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.",
+        "captionId": "basis-caption-all",
+        "count": 1,
+        "focus": "basis-all-tests",
+        "hash": "#basis-all-tests",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-all",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-all",
+        "y": 1165
+      },
+      "axLine": "\t\t\t\t47 container ID: basis-view-all, Барлық тесттер. Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.",
+      "roleLine": "      - figure \"Барлық тесттер. Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.\":",
+      "pass": true
+    },
+    {
+      "locale": "kk",
+      "width": 390,
+      "buttonLabel": "Іздеу",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Іздеу. Атауы бойынша іздеу нәтижесінде бір сәйкес тест қалды.",
+        "captionId": "basis-caption-search",
+        "count": 1,
+        "focus": "basis-search",
+        "hash": "#basis-search",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-search",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-search",
+        "y": 1165
+      },
+      "axLine": "\t\t\t\t201 container Іздеу. Атауы бойынша іздеу нәтижесінде бір сәйкес тест қалды., ID: basis-view-search",
+      "roleLine": "      - figure \"Іздеу. Атауы бойынша іздеу нәтижесінде бір сәйкес тест қалды.\":",
+      "pass": true
+    },
+    {
+      "locale": "kk",
+      "width": 390,
+      "buttonLabel": "Қиындық сүзгісі",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [],
+        "theme": null,
+        "top": 193,
+        "view": "basis-view-difficulty",
+        "y": 1216
+      },
+      "axLine": "\t\t\t\t201 container Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды., ID: basis-view-difficulty",
+      "roleLine": "      - figure \"Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды.\":",
+      "pass": true
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "buttonLabel": "Все тесты",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Все тесты. Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.",
+        "captionId": "basis-caption-all",
+        "count": 1,
+        "focus": "basis-all-tests",
+        "hash": "#basis-all-tests",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-all",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-all",
+        "y": 1126
+      },
+      "axLine": "\t\t\t\t47 container Все тесты. Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности., ID: basis-view-all",
+      "roleLine": "      - figure \"Все тесты. Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.\":",
+      "pass": true
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "buttonLabel": "Поиск",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Поиск. Поиск по названию оставляет один подходящий тест.",
+        "captionId": "basis-caption-search",
+        "count": 1,
+        "focus": "basis-search",
+        "hash": "#basis-search",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-search",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-search",
+        "y": 1126
+      },
+      "axLine": "\t\t\t\t201 container Поиск. Поиск по названию оставляет один подходящий тест., ID: basis-view-search",
+      "roleLine": "      - figure \"Поиск. Поиск по названию оставляет один подходящий тест.\":",
+      "pass": true
+    },
+    {
+      "locale": "ru",
+      "width": 390,
+      "buttonLabel": "Фильтр по сложности",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [],
+        "theme": null,
+        "top": 194,
+        "view": "basis-view-difficulty",
+        "y": 1176
+      },
+      "axLine": "\t\t\t\t201 container Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест., ID: basis-view-difficulty",
+      "roleLine": "      - figure \"Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест.\":",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "buttonLabel": "All Tests",
+      "data": {
+        "assetWidth": 742,
+        "caption": "All Tests. The unfiltered list reports four tests and displays examples from different difficulty levels.",
+        "captionId": "basis-caption-all",
+        "count": 1,
+        "focus": "basis-all-tests",
+        "hash": "#basis-all-tests",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-all",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-all",
+        "y": 1059
+      },
+      "axLine": "\t\t\t\t47 container ID: basis-view-all, All Tests. The unfiltered list reports four tests and displays examples from different difficulty levels.",
+      "roleLine": "      - figure \"All Tests. The unfiltered list reports four tests and displays examples from different difficulty levels.\":",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "buttonLabel": "Search",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Search. A title search narrows the list to one matching test.",
+        "captionId": "basis-caption-search",
+        "count": 1,
+        "focus": "basis-search",
+        "hash": "#basis-search",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-search",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-search",
+        "y": 1059
+      },
+      "axLine": "\t\t\t\t201 container Search. A title search narrows the list to one matching test., ID: basis-view-search",
+      "roleLine": "      - figure \"Search. A title search narrows the list to one matching test.\":",
+      "pass": true
+    },
+    {
+      "locale": "en",
+      "width": 390,
+      "buttonLabel": "Difficulty Filter",
+      "data": {
+        "assetWidth": 742,
+        "caption": "Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [],
+        "theme": null,
+        "top": 244,
+        "view": "basis-view-difficulty",
+        "y": 1059
+      },
+      "axLine": "\t\t\t\t201 container Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty., ID: basis-view-difficulty",
+      "roleLine": "      - figure \"Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty.\":",
+      "pass": true
+    }
+  ],
+  "gallery": [
+    {
+      "w": 390,
+      "locale": "kk",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "Барлық тесттер. Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-all",
+          "y": 1227
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Іздеу. Атауы бойынша іздеу нәтижесінде бір сәйкес тест қалды.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 243,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-search",
+          "y": 1227
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-difficulty",
+          "y": 1227
+        }
+      ],
+      "pass": true
+    },
+    {
+      "w": 390,
+      "locale": "ru",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "Все тесты. Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 185,
+          "view": "basis-view-all",
+          "y": 1187
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Поиск. Поиск по названию оставляет один подходящий тест.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 243,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 185,
+          "view": "basis-view-search",
+          "y": 1187
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 185,
+          "view": "basis-view-difficulty",
+          "y": 1187
+        }
+      ],
+      "pass": true
+    },
+    {
+      "w": 390,
+      "locale": "en",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "All Tests. The unfiltered list reports four tests and displays examples from different difficulty levels.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-all",
+          "y": 1121
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Search. A title search narrows the list to one matching test.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 243,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-search",
+          "y": 1121
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 243,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 184,
+          "view": "basis-view-difficulty",
+          "y": 1121
+        }
+      ],
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "locale": "kk",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "Барлық тесттер. Сүзгісіз тізімде төрт тест табылды. Көрсетілген мысалдардың қиындық деңгейлері әртүрлі.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 389,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-all",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Іздеу. Атауы бойынша іздеу нәтижесінде бір сәйкес тест қалды.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 389,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-search",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 389,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-difficulty",
+          "y": 1125
+        }
+      ],
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "locale": "ru",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "Все тесты. Без фильтров найдено четыре теста. В списке видны примеры разных уровней сложности.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 367,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-all",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Поиск. Поиск по названию оставляет один подходящий тест.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 367,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-search",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 367,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-difficulty",
+          "y": 1125
+        }
+      ],
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "locale": "en",
+      "frames": [
+        {
+          "assetWidth": 742,
+          "caption": "All Tests. The unfiltered list reports four tests and displays examples from different difficulty levels.",
+          "captionId": "basis-caption-all",
+          "count": 1,
+          "focus": "basis-all-tests",
+          "hash": "#basis-all-tests",
+          "height": 367,
+          "keyboard": true,
+          "labelledBy": "basis-caption-all",
+          "selected": [
+            "basis-all-tests"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-all",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Search. A title search narrows the list to one matching test.",
+          "captionId": "basis-caption-search",
+          "count": 1,
+          "focus": "basis-search",
+          "hash": "#basis-search",
+          "height": 367,
+          "keyboard": false,
+          "labelledBy": "basis-caption-search",
+          "selected": [
+            "basis-search"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-search",
+          "y": 1125
+        },
+        {
+          "assetWidth": 742,
+          "caption": "Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty.",
+          "captionId": "basis-caption-difficulty",
+          "count": 1,
+          "focus": "basis-difficulty",
+          "hash": "#basis-difficulty",
+          "height": 367,
+          "keyboard": true,
+          "labelledBy": "basis-caption-difficulty",
+          "selected": [
+            "basis-difficulty"
+          ],
+          "theme": "light",
+          "top": 71,
+          "view": "basis-view-difficulty",
+          "y": 1125
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "failures": [
+    {
+      "locale": "kk",
+      "mode": "scripts enabled with failed images",
+      "basis": {
+        "brokenBoxVisible": false,
+        "complete": true,
+        "descriptionLength": 98,
+        "naturalWidth": 0,
+        "noticeVisible": true,
+        "scriptsRan": true,
+        "windowHidden": true
+      },
+      "alternate": {
+        "assetWidth": 742,
+        "caption": "Қиындық сүзгісі. Орташа қиындық деңгейін таңдағанда сол деңгейдегі бір тест қалды.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [
+          "basis-difficulty"
+        ],
+        "theme": "light",
+        "top": 449,
+        "view": "basis-view-difficulty",
+        "y": 962
+      },
+      "chart": {
+        "brokenBoxVisible": false,
+        "chartHidden": true,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 480,
+        "naturalWidth": 0
+      },
+      "status": "pass"
+    },
+    {
+      "locale": "ru",
+      "mode": "scripts enabled with failed images",
+      "basis": {
+        "brokenBoxVisible": false,
+        "complete": true,
+        "descriptionLength": 78,
+        "naturalWidth": 0,
+        "noticeVisible": true,
+        "scriptsRan": true,
+        "windowHidden": true
+      },
+      "alternate": {
+        "assetWidth": 742,
+        "caption": "Фильтр по сложности. После выбора среднего уровня сложности остаётся один подходящий тест.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [
+          "basis-difficulty"
+        ],
+        "theme": "light",
+        "top": 453,
+        "view": "basis-view-difficulty",
+        "y": 919
+      },
+      "chart": {
+        "brokenBoxVisible": false,
+        "chartHidden": true,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 502,
+        "naturalWidth": 0
+      },
+      "status": "pass"
+    },
+    {
+      "locale": "en",
+      "mode": "scripts enabled with failed images",
+      "basis": {
+        "brokenBoxVisible": false,
+        "complete": true,
+        "descriptionLength": 84,
+        "naturalWidth": 0,
+        "noticeVisible": true,
+        "scriptsRan": true,
+        "windowHidden": true
+      },
+      "alternate": {
+        "assetWidth": 742,
+        "caption": "Difficulty Filter. Selecting Intermediate narrows the list to one test of that difficulty.",
+        "captionId": "basis-caption-difficulty",
+        "count": 1,
+        "focus": "basis-difficulty",
+        "hash": "#basis-difficulty",
+        "height": 243,
+        "keyboard": true,
+        "labelledBy": "basis-caption-difficulty",
+        "selected": [
+          "basis-difficulty"
+        ],
+        "theme": "light",
+        "top": 493,
+        "view": "basis-view-difficulty",
+        "y": 812
+      },
+      "chart": {
+        "brokenBoxVisible": false,
+        "chartHidden": true,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 444,
+        "naturalWidth": 0
+      },
+      "status": "pass"
+    },
+    {
+      "locale": "kk",
+      "mode": "scripts blocked with failed images",
+      "basis": {
+        "brokenBoxVisible": true,
+        "complete": true,
+        "descriptionLength": 98,
+        "naturalWidth": 0,
+        "noticeVisible": false,
+        "scriptsRan": false,
+        "windowHidden": false
+      },
+      "alternate": null,
+      "chart": {
+        "brokenBoxVisible": true,
+        "chartHidden": false,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 480,
+        "naturalWidth": 0
+      },
+      "status": "confirmed limitation"
+    },
+    {
+      "locale": "ru",
+      "mode": "scripts blocked with failed images",
+      "basis": {
+        "brokenBoxVisible": true,
+        "complete": true,
+        "descriptionLength": 78,
+        "naturalWidth": 0,
+        "noticeVisible": false,
+        "scriptsRan": false,
+        "windowHidden": false
+      },
+      "alternate": null,
+      "chart": {
+        "brokenBoxVisible": true,
+        "chartHidden": false,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 502,
+        "naturalWidth": 0
+      },
+      "status": "confirmed limitation"
+    },
+    {
+      "locale": "en",
+      "mode": "scripts blocked with failed images",
+      "basis": {
+        "brokenBoxVisible": true,
+        "complete": true,
+        "descriptionLength": 84,
+        "naturalWidth": 0,
+        "noticeVisible": false,
+        "scriptsRan": false,
+        "windowHidden": false
+      },
+      "alternate": null,
+      "chart": {
+        "brokenBoxVisible": true,
+        "chartHidden": false,
+        "complete": true,
+        "creditVisible": true,
+        "descriptionLength": 444,
+        "naturalWidth": 0
+      },
+      "status": "confirmed limitation"
+    }
+  ],
+  "theme": [
+    {
+      "expected": "dark",
+      "before": {
+        "delta": 0.296875,
+        "gap": 16,
+        "hash": "#projects",
+        "y": 864
+      },
+      "stages": [
+        {
+          "hash": "#projects",
+          "lang": "kk",
+          "pressed": "true",
+          "theme": "dark"
+        },
+        {
+          "hash": "#projects",
+          "lang": "ru",
+          "pressed": "true",
+          "theme": "dark"
+        },
+        {
+          "hash": "#projects",
+          "lang": "en",
+          "pressed": "true",
+          "theme": "dark"
+        },
+        {
+          "hash": "#projects",
+          "lang": "en",
+          "pressed": "true",
+          "theme": "dark"
+        }
+      ],
+      "pass": true
+    },
+    {
+      "expected": "light",
+      "before": {
+        "delta": 0.296875,
+        "gap": 16,
+        "hash": "#projects",
+        "y": 864
+      },
+      "stages": [
+        {
+          "hash": "#projects",
+          "lang": "kk",
+          "pressed": "false",
+          "theme": "light"
+        },
+        {
+          "hash": "#projects",
+          "lang": "ru",
+          "pressed": "false",
+          "theme": "light"
+        },
+        {
+          "hash": "#projects",
+          "lang": "en",
+          "pressed": "false",
+          "theme": "light"
+        },
+        {
+          "hash": "#projects",
+          "lang": "en",
+          "pressed": "false",
+          "theme": "light"
+        }
+      ],
+      "pass": true
+    }
+  ],
+  "interrupted": [
+    {
+      "w": 390,
+      "from": "en",
+      "to": "ru",
+      "key": "Home",
+      "before": {
+        "delta": 4712,
+        "gap": 4951,
+        "hash": "#interests",
+        "y": 0
+      },
+      "afterHome": {
+        "delta": 4710,
+        "gap": 4949,
+        "hash": "#interests",
+        "y": 2
+      },
+      "url": "http://127.0.0.1:8090/ru/#intro",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "from": "en",
+      "to": "ru",
+      "key": "Home",
+      "before": {
+        "delta": 3254,
+        "gap": 3642,
+        "hash": "#interests",
+        "y": 0
+      },
+      "afterHome": {
+        "delta": 3253,
+        "gap": 3641,
+        "hash": "#interests",
+        "y": 1
+      },
+      "url": "http://127.0.0.1:8090/ru/#intro",
+      "pass": true
+    }
+  ],
+  "wheel": [
+    {
+      "w": 390,
+      "before": {
+        "delta": 4712,
+        "gap": 4951,
+        "hash": "#interests",
+        "y": 0
+      },
+      "afterWheel": {
+        "delta": 4706,
+        "gap": 4945,
+        "hash": "#interests",
+        "y": 6
+      },
+      "url": "http://127.0.0.1:8090/ru/#intro",
+      "pass": true
+    },
+    {
+      "w": 1366,
+      "before": {
+        "delta": 3254,
+        "gap": 3642,
+        "hash": "#interests",
+        "y": 0
+      },
+      "afterWheel": {
+        "delta": 3251,
+        "gap": 3639,
+        "hash": "#interests",
+        "y": 3
+      },
+      "url": "http://127.0.0.1:8090/ru/#intro",
+      "pass": true
+    }
+  ],
+  "scope": {
+    "viewport": "Browser viewport emulation. No physical device or screen reader speech check.",
+    "accessibility": "Figure roles and names checked in the Chromium accessibility snapshots. Keyboard controls were operated with Enter and Tab.",
+    "theme": "Read the actual data-theme and aria-pressed values after each locale switch and reload, with the Projects anchor settled."
+  }
+}
